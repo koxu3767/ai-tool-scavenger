@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game-Anything (AGX) — 以代理驅動的平台，將想學的主題轉成互動遊戲。 | AI 工具拾荒誌</title>
+  <meta name="description" content="Game-Anything（AGX）是以代理為核心的學習遊戲平台，把知識融入遊戲規則而非被動測驗。支援自行生成遊戲，並有 GameHub 讓社群透過 PR 分享。透過 npm 發佈，需要 Node 與 Python。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/game-anything/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/game-anything/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/game-anything/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/game-anything/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Game-Anything (AGX) — 以代理驅動的平台，將想學的主題轉成互動遊戲。 | AI 工具拾荒誌">
+  <meta property="og:description" content="Game-Anything（AGX）是以代理為核心的學習遊戲平台，把知識融入遊戲規則而非被動測驗。支援自行生成遊戲，並有 GameHub 讓社群透過 PR 分享。透過 npm 發佈，需要 Node 與 Python。">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/game-anything/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Game-Anything (AGX) — 以代理驅動的平台，將想學的主題轉成互動遊戲。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="Game-Anything（AGX）是以代理為核心的學習遊戲平台，把知識融入遊戲規則而非被動測驗。支援自行生成遊戲，並有 GameHub 讓社群透過 PR 分享。透過 npm 發佈，需要 Node 與 Python。">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Game-Anything (AGX)", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/game-anything/", "codeRepository": "https://github.com/HKUDS/Game-Anything", "description": "Game-Anything（AGX）是以代理為核心的學習遊戲平台，把知識融入遊戲規則而非被動測驗。支援自行生成遊戲，並有 GameHub 讓社群透過 PR 分享。透過 npm 發佈，需要 Node 與 Python。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "它能做什麼？", "acceptedAnswer": {"@type": "Answer", "text": "利用 AI 代理把學習主題轉成互動遊戲。"}}, {"@type": "Question", "name": "能貢獻自己的遊戲嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，GameHub 讓你製作遊戲並提交 PR 分享。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/game-anything/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/ai-agents/index.html">AI 代理與自動化</a>
+  <span>/</span>
+  <span>Game-Anything (AGX)</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/ai-agents/index.html">AI 代理與自動化</a>
+      <span class="velocity-pill">+898.5 stars/day</span>
+    </div>
+    <h1>Game-Anything (AGX)</h1>
+    <p class="detail-tagline">以代理驅動的平台，將想學的主題轉成互動遊戲。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/HKUDS/Game-Anything" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://agx.cool" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">9.6k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+898.5</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">JavaScript</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">MIT</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">進階</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">Game-Anything（AGX）是以代理為核心的學習遊戲平台，把知識融入遊戲規則而非被動測驗。支援自行生成遊戲，並有 GameHub 讓社群透過 PR 分享。透過 npm 發佈，需要 Node 與 Python。</p>
+    <div class="tag-row">
+      <span class="tag">#game-generation</span>
+      <span class="tag">#edtech</span>
+      <span class="tag">#agentic-ai</span>
+      <span class="tag">#browser-games</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>以可玩遊戲教授演算法或樂理</li>
+      <li>用代理生成客製化教育瀏覽器遊戲</li>
+      <li>透過 GameHub 分享遊戲</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>學習內容融入遊戲並即時回饋</li>
+        <li>有社群 GameHub 可分享</li>
+        <li>MIT 授權</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>生成遊戲品質取決於底層 LLM</li>
+        <li>需同時具備 Node 與 Python 環境</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>它能做什麼？</summary>
+        <p>利用 AI 代理把學習主題轉成互動遊戲。</p>
+      </details>
+      <details class="faq-item">
+        <summary>能貢獻自己的遊戲嗎？</summary>
+        <p>可以，GameHub 讓你製作遊戲並提交 PR 分享。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 81.2k</span>
+          <span class="velocity-pill">+1258.9/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/dsh-go/index.html">dsh-Go</a></h3>
+        <p class="card-tagline">跨平台客戶端，在手機上執行編碼代理，並可遠端遙控你的電腦。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 216k</span>
+          <span class="velocity-pill">+745.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/orca/index.html">Orca</a></h3>
+        <p class="card-tagline">以自己的 Claude Code 或 Codex 訂閱運行一群程式開發機器人。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 277k</span>
+          <span class="velocity-pill">+534.2/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/hermes-agent/index.html">Hermes Agent</a></h3>
+        <p class="card-tagline">具備長期記憶與技能學習、可在多平台對話的自我進化代理。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「AI 代理與自動化」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

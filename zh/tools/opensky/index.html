@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opensky — 以語音或文字操控桌面的免費 AI 代理，並可使用本地模型。 | AI 工具拾荒誌</title>
+  <meta name="description" content="Opensky 是以 Electron 打造的 AI 桌面代理，支援 macOS、Windows 與 Linux。你可用語音或文字下達指令，它能開啟應用程式、指出按鈕、點擊、捲動與輸入。可用 ChatGPT 登入、自備 API 金鑰，或搭配 Ollama 與 Whisper 在本機執行。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/opensky/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/opensky/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/opensky/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/opensky/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Opensky — 以語音或文字操控桌面的免費 AI 代理，並可使用本地模型。 | AI 工具拾荒誌">
+  <meta property="og:description" content="Opensky 是以 Electron 打造的 AI 桌面代理，支援 macOS、Windows 與 Linux。你可用語音或文字下達指令，它能開啟應用程式、指出按鈕、點擊、捲動與輸入。可用 ChatGPT 登入、自備 API 金鑰，或搭配 Ollama 與 Whisper 在本機執行。">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/opensky/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Opensky — 以語音或文字操控桌面的免費 AI 代理，並可使用本地模型。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="Opensky 是以 Electron 打造的 AI 桌面代理，支援 macOS、Windows 與 Linux。你可用語音或文字下達指令，它能開啟應用程式、指出按鈕、點擊、捲動與輸入。可用 ChatGPT 登入、自備 API 金鑰，或搭配 Ollama 與 Whisper 在本機執行。">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Opensky", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/opensky/", "codeRepository": "https://github.com/saadkamal/opensky", "description": "Opensky 是以 Electron 打造的 AI 桌面代理，支援 macOS、Windows 與 Linux。你可用語音或文字下達指令，它能開啟應用程式、指出按鈕、點擊、捲動與輸入。可用 ChatGPT 登入、自備 API 金鑰，或搭配 Ollama 與 Whisper 在本機執行。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "需要網路連線嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不一定，README 說明可用 Ollama 與 Whisper 於本機執行。"}}, {"@type": "Question", "name": "支援哪些平台？", "acceptedAnswer": {"@type": "Answer", "text": "macOS、Windows 與 Linux。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/opensky/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/browser-automation/index.html">瀏覽器與桌面控制</a>
+  <span>/</span>
+  <span>Opensky</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/browser-automation/index.html">瀏覽器與桌面控制</a>
+      <span class="velocity-pill">+861.1 stars/day</span>
+    </div>
+    <h1>Opensky</h1>
+    <p class="detail-tagline">以語音或文字操控桌面的免費 AI 代理，並可使用本地模型。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/saadkamal/opensky" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://saadkamal.github.io/opensky/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">9.1k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+861.1</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">JavaScript</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">MIT</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">入門</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">Opensky 是以 Electron 打造的 AI 桌面代理，支援 macOS、Windows 與 Linux。你可用語音或文字下達指令，它能開啟應用程式、指出按鈕、點擊、捲動與輸入。可用 ChatGPT 登入、自備 API 金鑰，或搭配 Ollama 與 Whisper 在本機執行。</p>
+    <div class="tag-row">
+      <span class="tag">#desktop-agent</span>
+      <span class="tag">#voice-control</span>
+      <span class="tag">#computer-use</span>
+      <span class="tag">#electron</span>
+      <span class="tag">#ollama</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>以語音指令免手操作桌面任務</li>
+      <li>在不熟悉的應用程式中引導找到按鈕與設定</li>
+      <li>以 Ollama 與 Whisper 進行純本機桌面自動化</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>提供現成安裝檔與 SHA-256 檢查碼，適合非開發者</li>
+        <li>後端彈性：ChatGPT 登入、自備金鑰或本地模型</li>
+        <li>跨平台且文件完整</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>AI 代理控制桌面本身有風險，需留意其操作</li>
+        <li>README 自稱「最佳」替代方案，並無獨立評測佐證</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>需要網路連線嗎？</summary>
+        <p>不一定，README 說明可用 Ollama 與 Whisper 於本機執行。</p>
+      </details>
+      <details class="faq-item">
+        <summary>支援哪些平台？</summary>
+        <p>macOS、Windows 與 Linux。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 45.4k</span>
+          <span class="velocity-pill">+3479.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/freefall/index.html">Freefall</a></h3>
+        <p class="card-tagline">能聽、能看螢幕、能代為操作的語音桌面代理，支援任意模型。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 3.3k</span>
+          <span class="velocity-pill">+1567.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/blood-browser/index.html">blood-browser</a></h3>
+        <p class="card-tagline">從零打造、單一 26 MB 檔案的無頭瀏覽器，專為爬取與自動化設計。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 6.6k</span>
+          <span class="velocity-pill">+864.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/deskdive/index.html">DeskDive</a></h3>
+        <p class="card-tagline">精巧的 Rust 單一執行檔，透過 stdio MCP 讓任何 AI 模型操控桌面。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「瀏覽器與桌面控制」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

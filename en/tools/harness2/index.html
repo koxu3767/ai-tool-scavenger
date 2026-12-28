@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harness² — A framework that recursively refines an agent&#39;s harness while keeping model weights fixed. | AI Tool Scavenger</title>
+  <meta name="description" content="Harness² is a plug-and-play framework from Google Research for recursive agent harnessing, i.e. optimizing the prompts, tools, memory, skills and orchestration ">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/harness2/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/harness2/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/harness2/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/harness2/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Harness² — A framework that recursively refines an agent&#39;s harness while keeping model weights fixed. | AI Tool Scavenger">
+  <meta property="og:description" content="Harness² is a plug-and-play framework from Google Research for recursive agent harnessing, i.e. optimizing the prompts, tools, memory, skills and orchestration ">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/en/tools/harness2/">
+  <meta property="og:site_name" content="AI Tool Scavenger">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Harness² — A framework that recursively refines an agent&#39;s harness while keeping model weights fixed. | AI Tool Scavenger">
+  <meta name="twitter:description" content="Harness² is a plug-and-play framework from Google Research for recursive agent harnessing, i.e. optimizing the prompts, tools, memory, skills and orchestration ">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Harness²", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/en/tools/harness2/", "codeRepository": "https://github.com/google-research/harness2", "description": "Harness² is a plug-and-play framework from Google Research for recursive agent harnessing, i.e. optimizing the prompts, tools, memory, skills and orchestration around a model. It uses task-level Propose–Probe–Compose refinement plus a persistent improvement harness that accumulates lessons across tasks. The release supports parallel and sequential recursion and OpenCode and Codex executors.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a harness?", "acceptedAnswer": {"@type": "Answer", "text": "The system around a model that lets it act as an agent: prompts, tools, memory, skills and orchestration."}}, {"@type": "Question", "name": "Does it fine-tune the model?", "acceptedAnswer": {"@type": "Answer", "text": "No. It keeps model weights fixed and only refines the harness."}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../en/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI Tool Scavenger</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../en/index.html" class="active">Directory</a>
+        <a href="../../../en/newsletter/index.html">Newsletter</a>
+        <a href="../../../en/sponsor/index.html">Sponsor</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../zh/tools/harness2/index.html" hreflang="zh-Hant">繁中</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../en/index.html">Directory</a>
+  <span>/</span>
+  <a href="../../../en/category/ai-agents/index.html">AI Agents &amp; Autonomous Systems</a>
+  <span>/</span>
+  <span>Harness²</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../en/category/ai-agents/index.html">AI Agents &amp; Autonomous Systems</a>
+      <span class="velocity-pill">+420.9 stars/day</span>
+    </div>
+    <h1>Harness²</h1>
+    <p class="detail-tagline">A framework that recursively refines an agent&#39;s harness while keeping model weights fixed.</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/google-research/harness2" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">33.8k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+420.9</span><span class="stat-label">Stars / Day</span></div>
+    <div class="stat-box"><span class="stat-value">Python</span><span class="stat-label">Language</span></div>
+    <div class="stat-box"><span class="stat-value">Apache-2.0</span><span class="stat-label">License</span></div>
+    <div class="stat-box"><span class="stat-value">Advanced</span><span class="stat-label">Difficulty</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>Overview</h2>
+    <p class="prose">Harness² is a plug-and-play framework from Google Research for recursive agent harnessing, i.e. optimizing the prompts, tools, memory, skills and orchestration around a model. It uses task-level Propose–Probe–Compose refinement plus a persistent improvement harness that accumulates lessons across tasks. The release supports parallel and sequential recursion and OpenCode and Codex executors.</p>
+    <div class="tag-row">
+      <span class="tag">#agent-harness</span>
+      <span class="tag">#recursive-agents</span>
+      <span class="tag">#research</span>
+      <span class="tag">#codex</span>
+      <span class="tag">#opencode</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>Practical Use Cases</h2>
+    <ul class="bullet-list">
+      <li>Experiment with automatically improving an agent harness on unseen tasks</li>
+      <li>Reproduce or extend research on recursive harness optimization</li>
+      <li>Compare base and refined harnesses on benchmarks such as JobBench or LAB</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>Strengths</h2>
+      <ul class="bullet-list good">
+        <li>Keeps model weights fixed, so it works with existing models</li>
+        <li>Apache-2.0 licensed with support for OpenCode and Codex executors</li>
+        <li>Refinement needs no ground-truth feedback per the README</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>Limitations &amp; Caveats</h2>
+      <ul class="bullet-list warn">
+        <li>Research-oriented; setup and benchmark reproduction likely require significant effort</li>
+        <li>Reported gains come from the authors&#39; own evaluations and were not independently verified here</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>What is a harness?</summary>
+        <p>The system around a model that lets it act as an agent: prompts, tools, memory, skills and orchestration.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does it fine-tune the model?</summary>
+        <p>No. It keeps model weights fixed and only refines the harness.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>Related Tools in AI Agents &amp; Autonomous Systems</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 81.2k</span>
+          <span class="velocity-pill">+1258.9/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../en/tools/dsh-go/index.html">dsh-Go</a></h3>
+        <p class="card-tagline">A cross-platform client that runs coding agents on your phone and controls your computer remotely.</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 9.6k</span>
+          <span class="velocity-pill">+898.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../en/tools/game-anything/index.html">Game-Anything (AGX)</a></h3>
+        <p class="card-tagline">Agent-native platform that turns topics you want to learn into interactive games.</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 216k</span>
+          <span class="velocity-pill">+745.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../en/tools/orca/index.html">Orca</a></h3>
+        <p class="card-tagline">Run a fleet of coding bots on your own Claude Code or Codex subscription.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>Building an AI tool? Feature it at the top of AI Agents &amp; Autonomous Systems and in our weekly digest.</p>
+    <a class="btn secondary" href="../../../en/sponsor/index.html">Sponsor a Listing →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI Tool Scavenger</strong>
+        <p class="muted">Daily-curated open-source AI agents, workflows, and developer tools.</p>
+        <p class="muted small">Auto-updated daily · Last build: 2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../en/index.html">Home</a>
+        <a href="../../../en/newsletter/index.html">Newsletter</a>
+        <a href="../../../en/sponsor/index.html">Sponsor</a>
+        <a href="../../../rss-en.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

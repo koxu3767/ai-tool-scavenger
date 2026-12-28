@@ -1,0 +1,45 @@
+# AI Tool Scavenger (AI 工具拾荒誌)
+
+> A daily-updated bilingual directory tracking the fastest-growing open-source AI agents, coding skills, local LLMs, voice/3D tools, and security automation.
+
+- English Directory: https://koxu3767.github.io/ai-tool-scavenger/en/
+- Traditional Chinese Directory: https://koxu3767.github.io/ai-tool-scavenger/zh/
+- Sitemap: https://koxu3767.github.io/ai-tool-scavenger/sitemap.xml
+- RSS (EN): https://koxu3767.github.io/ai-tool-scavenger/rss-en.xml
+- RSS (ZH): https://koxu3767.github.io/ai-tool-scavenger/rss-zh.xml
+- YouTube Channel (科技拾荒者): https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q
+
+## Categories
+- [AI Agents & Autonomous Systems / AI 代理與自動化](https://koxu3767.github.io/ai-tool-scavenger/en/category/ai-agents/): Autonomous multi-step agents, orchestrators, harnesses, and self-running bot fleets.
+- [Coding Agents & Skills / 程式開發與技能框架](https://koxu3767.github.io/ai-tool-scavenger/en/category/coding-skills/): Prompting frameworks, agent skill libraries, IDE integrations, and engineering workflows.
+- [Local AI & Self-Hosting / 本地部署與開源模型](https://koxu3767.github.io/ai-tool-scavenger/en/category/local-models/): Run LLMs and AI assistants privately on your laptop, homelab, or mobile device.
+- [Voice, 3D & Creative AI / 語音、3D 與多媒體](https://koxu3767.github.io/ai-tool-scavenger/en/category/voice-media/): Open-source voice cloning, Live2D, 3D modeling engines, and creative generation tools.
+- [Browser & Computer Use / 瀏覽器與桌面控制](https://koxu3767.github.io/ai-tool-scavenger/en/category/browser-automation/): Headless browsers, GUI control agents, voice-to-click automation, and web scraping tools.
+- [AI Security & DevOps / 資安稽核與運維](https://koxu3767.github.io/ai-tool-scavenger/en/category/security-ops/): Autonomous security audits, penetration testing, red-team agents, and ops tooling.
+
+## Top Trending Tools
+- [Freefall](https://koxu3767.github.io/ai-tool-scavenger/en/tools/freefall/): Voice and screen agent that listens, watches your display, and clicks, with any model. (45.4k stars, +3479.5/day) — https://github.com/walidboulanouar/freefall
+- [Sculta](https://koxu3767.github.io/ai-tool-scavenger/en/tools/sculta/): A compact pure-Rust headless 3D modeling engine for AI agents, with CLI and MCP server. (40.4k stars, +1597.0/day) — https://github.com/wrong-nebula/sculta
+- [blood-browser](https://koxu3767.github.io/ai-tool-scavenger/en/tools/blood-browser/): A from-scratch headless browser in one 26 MB file, built for scraping and automation. (3.3k stars, +1567.4/day) — https://github.com/context-dot-dev/blood-browser
+- [dsh-Go](https://koxu3767.github.io/ai-tool-scavenger/en/tools/dsh-go/): A cross-platform client that runs coding agents on your phone and controls your computer remotely. (81.2k stars, +1258.9/day) — https://github.com/ccch1mneyyy/dsh-Go
+- [Ponytail](https://koxu3767.github.io/ai-tool-scavenger/en/tools/ponytail/): An agent skill that nudges your AI to write only the code the task needs. (220k stars, +1145.9/day) — https://github.com/DietrichGebert/ponytail
+- [Matt Pocock Skills](https://koxu3767.github.io/ai-tool-scavenger/en/tools/skills/): Small, composable agent skills for everyday engineering, usable with any model. (358k stars, +1104.8/day) — https://github.com/mattpocock/skills
+- [ECC (Everything Claude Code)](https://koxu3767.github.io/ai-tool-scavenger/en/tools/ecc/): Skills, memory and security tooling to optimize coding-agent harnesses across editors. (330k stars, +965.4/day) — https://github.com/affaan-m/ECC
+- [Game-Anything (AGX)](https://koxu3767.github.io/ai-tool-scavenger/en/tools/game-anything/): Agent-native platform that turns topics you want to learn into interactive games. (9.6k stars, +898.5/day) — https://github.com/HKUDS/Game-Anything
+- [Bob](https://koxu3767.github.io/ai-tool-scavenger/en/tools/bob/): A dependency-free 3D modeling and path-tracing engine that AI agents drive via scripts. (4.3k stars, +885.5/day) — https://github.com/Bndrwe/bob
+- [uai (all-uncensored-ai)](https://koxu3767.github.io/ai-tool-scavenger/en/tools/all-uncensored-ai/): One command that picks, installs and tunes a local uncensored model in Ollama for your hardware. (8.8k stars, +868.6/day) — https://github.com/51bodila/all-uncensored-ai
+- [DeskDive](https://koxu3767.github.io/ai-tool-scavenger/en/tools/deskdive/): Compact Rust binary giving any AI model or coding agent desktop control via stdio MCP. (6.6k stars, +864.5/day) — https://github.com/lymvista/DeskDive
+- [Opensky](https://koxu3767.github.io/ai-tool-scavenger/en/tools/opensky/): Free desktop AI agent you control by voice or text, with local-model option. (9.1k stars, +861.1/day) — https://github.com/saadkamal/opensky
+- [Superpowers](https://koxu3767.github.io/ai-tool-scavenger/en/tools/superpowers/): Composable skills and a development methodology for coding agents. (344k stars, +782.2/day) — https://github.com/obra/superpowers
+- [Orca](https://koxu3767.github.io/ai-tool-scavenger/en/tools/orca/): Run a fleet of coding bots on your own Claude Code or Codex subscription. (216k stars, +745.4/day) — https://github.com/stablyai/orca
+- [LangCore Live2D Studio](https://koxu3767.github.io/ai-tool-scavenger/en/tools/langcore-live2d-studio/): Browser-based WebGL2 Live2D studio with local webcam face tracking. (4.1k stars, +680.1/day) — https://github.com/Misakago/langcore-live2d-studio
+- [ARTEX](https://koxu3767.github.io/ai-tool-scavenger/en/tools/artex/): Self-hosted multi-agent pentesting that ties every finding to captured evidence. (54.5k stars, +602.4/day) — https://github.com/BaaRai/ARTEX
+- [Hermes Agent](https://koxu3767.github.io/ai-tool-scavenger/en/tools/hermes-agent/): Self-improving agent with persistent memory, skills and multi-platform messaging. (277k stars, +534.2/day) — https://github.com/NousResearch/hermes-agent
+- [VoiceStudio](https://koxu3767.github.io/ai-tool-scavenger/en/tools/voicestudio/): Open-source, fully local voice studio for cloning, dubbing, dictation and audiobooks. (136k stars, +520.0/day) — https://github.com/debpalash/VoiceStudio
+- [security-audit-skill](https://koxu3767.github.io/ai-tool-scavenger/en/tools/security-audit-skill/): Coding-agent skill for multi-phase security audits with verified, machine-readable findings. (90.5k stars, +487.8/day) — https://github.com/cloudflare/security-audit-skill
+- [Anthropic Agent Skills](https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/): Anthropic's public examples of Agent Skills: folders of instructions, scripts and resources. (213k stars, +462.3/day) — https://github.com/anthropics/skills
+- [UI UX Pro Max](https://koxu3767.github.io/ai-tool-scavenger/en/tools/ui-ux-pro-max-skill/): An AI skill that adds design intelligence to coding agents for building polished UI/UX. (174k stars, +441.9/day) — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- [Harness²](https://koxu3767.github.io/ai-tool-scavenger/en/tools/harness2/): A framework that recursively refines an agent's harness while keeping model weights fixed. (33.8k stars, +420.9/day) — https://github.com/google-research/harness2
+- [Agent Reach](https://koxu3767.github.io/ai-tool-scavenger/en/tools/agent-reach/): One CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu. (127k stars, +413.1/day) — https://github.com/Panniantong/Agent-Reach
+- [HyperFrames](https://koxu3767.github.io/ai-tool-scavenger/en/tools/hyperframes/): Open-source framework that turns HTML, CSS and JS into deterministic MP4 video, built for agents. (115k stars, +385.2/day) — https://github.com/heygen-com/hyperframes
+- [T3 Code](https://koxu3767.github.io/ai-tool-scavenger/en/tools/t3code/): Open-source control plane for running Claude Code, Codex and other coding agents from desktop, web or phone. (114k stars, +350.8/day) — https://github.com/pingdotgg/t3code

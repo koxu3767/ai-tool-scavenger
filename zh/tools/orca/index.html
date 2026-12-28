@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orca — 以自己的 Claude Code 或 Codex 訂閱運行一群程式開發機器人。 | AI 工具拾荒誌</title>
+  <meta name="description" content="Orca 是開源的代理開發環境，可用你自己的 Claude Code、Codex 等訂閱同時運行多個程式開發代理。你能從 Slack、Linear 或 GitHub 請機器人修正錯誤，再審查產出的 pull request。它支援協調多個工作代理、透過 SSH 的遠端伺服器，以及用於通知的行動應用程式。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/orca/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/orca/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/orca/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/orca/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Orca — 以自己的 Claude Code 或 Codex 訂閱運行一群程式開發機器人。 | AI 工具拾荒誌">
+  <meta property="og:description" content="Orca 是開源的代理開發環境，可用你自己的 Claude Code、Codex 等訂閱同時運行多個程式開發代理。你能從 Slack、Linear 或 GitHub 請機器人修正錯誤，再審查產出的 pull request。它支援協調多個工作代理、透過 SSH 的遠端伺服器，以及用於通知的行動應用程式。">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/orca/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Orca — 以自己的 Claude Code 或 Codex 訂閱運行一群程式開發機器人。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="Orca 是開源的代理開發環境，可用你自己的 Claude Code、Codex 等訂閱同時運行多個程式開發代理。你能從 Slack、Linear 或 GitHub 請機器人修正錯誤，再審查產出的 pull request。它支援協調多個工作代理、透過 SSH 的遠端伺服器，以及用於通知的行動應用程式。">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Orca", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/orca/", "codeRepository": "https://github.com/stablyai/orca", "description": "Orca 是開源的代理開發環境，可用你自己的 Claude Code、Codex 等訂閱同時運行多個程式開發代理。你能從 Slack、Linear 或 GitHub 請機器人修正錯誤，再審查產出的 pull request。它支援協調多個工作代理、透過 SSH 的遠端伺服器，以及用於通知的行動應用程式。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "它內建模型嗎？", "acceptedAnswer": {"@type": "Answer", "text": "沒有，它運行你自己的 Claude Code、Codex 等代理。"}}, {"@type": "Question", "name": "可以遠端運行嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，透過 Remote Orca Server 或 SSH 主機。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/orca/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/ai-agents/index.html">AI 代理與自動化</a>
+  <span>/</span>
+  <span>Orca</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/ai-agents/index.html">AI 代理與自動化</a>
+      <span class="velocity-pill">+745.4 stars/day</span>
+    </div>
+    <h1>Orca</h1>
+    <p class="detail-tagline">以自己的 Claude Code 或 Codex 訂閱運行一群程式開發機器人。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://orca.dev" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">216k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+745.4</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">TypeScript</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">MIT</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">進階</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">Orca 是開源的代理開發環境，可用你自己的 Claude Code、Codex 等訂閱同時運行多個程式開發代理。你能從 Slack、Linear 或 GitHub 請機器人修正錯誤，再審查產出的 pull request。它支援協調多個工作代理、透過 SSH 的遠端伺服器，以及用於通知的行動應用程式。</p>
+    <div class="tag-row">
+      <span class="tag">#agent-ide</span>
+      <span class="tag">#claude-code</span>
+      <span class="tag">#codex</span>
+      <span class="tag">#orchestration</span>
+      <span class="tag">#multi-agent</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>從 Slack 或 GitHub issue 將修錯任務委派給代理</li>
+      <li>把大型任務拆給各自工作區的多個代理</li>
+      <li>讓代理在遠端機器執行並以手機監控</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>可自帶訂閱與機器</li>
+        <li>同一代理可切換聊天或原始終端介面</li>
+        <li>支援遠端與行動裝置</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>需自備代理訂閱</li>
+        <li>部分功能連結到託管服務，需查閱文件確認本機範圍</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>它內建模型嗎？</summary>
+        <p>沒有，它運行你自己的 Claude Code、Codex 等代理。</p>
+      </details>
+      <details class="faq-item">
+        <summary>可以遠端運行嗎？</summary>
+        <p>可以，透過 Remote Orca Server 或 SSH 主機。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 81.2k</span>
+          <span class="velocity-pill">+1258.9/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/dsh-go/index.html">dsh-Go</a></h3>
+        <p class="card-tagline">跨平台客戶端，在手機上執行編碼代理，並可遠端遙控你的電腦。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 9.6k</span>
+          <span class="velocity-pill">+898.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/game-anything/index.html">Game-Anything (AGX)</a></h3>
+        <p class="card-tagline">以代理驅動的平台，將想學的主題轉成互動遊戲。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 277k</span>
+          <span class="velocity-pill">+534.2/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/hermes-agent/index.html">Hermes Agent</a></h3>
+        <p class="card-tagline">具備長期記憶與技能學習、可在多平台對話的自我進化代理。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「AI 代理與自動化」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

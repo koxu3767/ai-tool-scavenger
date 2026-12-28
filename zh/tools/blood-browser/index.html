@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>blood-browser — 從零打造、單一 26 MB 檔案的無頭瀏覽器，專為爬取與自動化設計。 | AI 工具拾荒誌</title>
+  <meta name="description" content="blood-browser 是以 Blood 語言從零撰寫的無頭瀏覽器，內部不含 Chromium。可輸出執行 JavaScript 後的 HTML、Markdown 與截圖，並支援 Playwright、Puppeteer、Selenium 與 MCP。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/blood-browser/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/blood-browser/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/blood-browser/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/blood-browser/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="blood-browser — 從零打造、單一 26 MB 檔案的無頭瀏覽器，專為爬取與自動化設計。 | AI 工具拾荒誌">
+  <meta property="og:description" content="blood-browser 是以 Blood 語言從零撰寫的無頭瀏覽器，內部不含 Chromium。可輸出執行 JavaScript 後的 HTML、Markdown 與截圖，並支援 Playwright、Puppeteer、Selenium 與 MCP。">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/blood-browser/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="blood-browser — 從零打造、單一 26 MB 檔案的無頭瀏覽器，專為爬取與自動化設計。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="blood-browser 是以 Blood 語言從零撰寫的無頭瀏覽器，內部不含 Chromium。可輸出執行 JavaScript 後的 HTML、Markdown 與截圖，並支援 Playwright、Puppeteer、Selenium 與 MCP。">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "blood-browser", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/blood-browser/", "codeRepository": "https://github.com/context-dot-dev/blood-browser", "description": "blood-browser 是以 Blood 語言從零撰寫的無頭瀏覽器，內部不含 Chromium。可輸出執行 JavaScript 後的 HTML、Markdown 與截圖，並支援 Playwright、Puppeteer、Selenium 與 MCP。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "需要安裝 Chrome 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。它是獨立引擎，README 說明內部不含 Chromium。"}}, {"@type": "Question", "name": "支援哪些平台？", "acceptedAnswer": {"@type": "Answer", "text": "支援具 AVX2 的 Windows x64、Linux x64 或 Arm64（glibc 2.28 以上），以及 Apple silicon Mac。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/blood-browser/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/browser-automation/index.html">瀏覽器與桌面控制</a>
+  <span>/</span>
+  <span>blood-browser</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/browser-automation/index.html">瀏覽器與桌面控制</a>
+      <span class="velocity-pill">+1567.4 stars/day</span>
+    </div>
+    <h1>blood-browser</h1>
+    <p class="detail-tagline">從零打造、單一 26 MB 檔案的無頭瀏覽器，專為爬取與自動化設計。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/context-dot-dev/blood-browser" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://bloodbrowser.context.dev" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">3.3k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+1567.4</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">JavaScript</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">MIT</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">進階</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">blood-browser 是以 Blood 語言從零撰寫的無頭瀏覽器，內部不含 Chromium。可輸出執行 JavaScript 後的 HTML、Markdown 與截圖，並支援 Playwright、Puppeteer、Selenium 與 MCP。</p>
+    <div class="tag-row">
+      <span class="tag">#headless-browser</span>
+      <span class="tag">#scraping</span>
+      <span class="tag">#mcp</span>
+      <span class="tag">#playwright</span>
+      <span class="tag">#automation</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>取得執行 JavaScript 後的頁面 HTML</li>
+      <li>在腳本或 CI 中擷取網頁截圖</li>
+      <li>透過 MCP 為 AI 代理提供輕量瀏覽器</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>單一執行檔，無須下載 Chrome 或驅動程式</li>
+        <li>可搭配既有 Playwright、Puppeteer、Selenium 程式</li>
+        <li>MIT 授權</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>硬體需求嚴格：x64 需 AVX2，Arm64 需 Armv8.2，不支援 Raspberry Pi 4</li>
+        <li>作為新引擎，網站相容性可能不及 Chromium</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>需要安裝 Chrome 嗎？</summary>
+        <p>不需要。它是獨立引擎，README 說明內部不含 Chromium。</p>
+      </details>
+      <details class="faq-item">
+        <summary>支援哪些平台？</summary>
+        <p>支援具 AVX2 的 Windows x64、Linux x64 或 Arm64（glibc 2.28 以上），以及 Apple silicon Mac。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 45.4k</span>
+          <span class="velocity-pill">+3479.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/freefall/index.html">Freefall</a></h3>
+        <p class="card-tagline">能聽、能看螢幕、能代為操作的語音桌面代理，支援任意模型。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 6.6k</span>
+          <span class="velocity-pill">+864.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/deskdive/index.html">DeskDive</a></h3>
+        <p class="card-tagline">精巧的 Rust 單一執行檔，透過 stdio MCP 讓任何 AI 模型操控桌面。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 9.1k</span>
+          <span class="velocity-pill">+861.1/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/opensky/index.html">Opensky</a></h3>
+        <p class="card-tagline">以語音或文字操控桌面的免費 AI 代理，並可使用本地模型。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「瀏覽器與桌面控制」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

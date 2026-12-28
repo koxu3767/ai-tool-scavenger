@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>security-audit-skill — 讓程式代理執行多階段資安稽核,並產出經獨立驗證的結構化發現。 | AI 工具拾荒誌</title>
+  <meta name="description" content="這項 Cloudflare 技能可讓程式代理擔任資安稽核員:稽核整個程式庫、在 CI 中依稽核結果審查每次變更,並可啟用由隔離代理組成的六階段流程,在沙箱中重現發現。它是 Cloudflare 漏洞探索框架的單一儲存庫起點。作者建議在用完即棄的容器或虛擬機中執行。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/security-audit-skill/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/security-audit-skill/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/security-audit-skill/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/security-audit-skill/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="security-audit-skill — 讓程式代理執行多階段資安稽核,並產出經獨立驗證的結構化發現。 | AI 工具拾荒誌">
+  <meta property="og:description" content="這項 Cloudflare 技能可讓程式代理擔任資安稽核員:稽核整個程式庫、在 CI 中依稽核結果審查每次變更,並可啟用由隔離代理組成的六階段流程,在沙箱中重現發現。它是 Cloudflare 漏洞探索框架的單一儲存庫起點。作者建議在用完即棄的容器或虛擬機中執行。">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/security-audit-skill/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="security-audit-skill — 讓程式代理執行多階段資安稽核,並產出經獨立驗證的結構化發現。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="這項 Cloudflare 技能可讓程式代理擔任資安稽核員:稽核整個程式庫、在 CI 中依稽核結果審查每次變更,並可啟用由隔離代理組成的六階段流程,在沙箱中重現發現。它是 Cloudflare 漏洞探索框架的單一儲存庫起點。作者建議在用完即棄的容器或虛擬機中執行。">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "security-audit-skill", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/security-audit-skill/", "codeRepository": "https://github.com/cloudflare/security-audit-skill", "description": "這項 Cloudflare 技能可讓程式代理擔任資安稽核員:稽核整個程式庫、在 CI 中依稽核結果審查每次變更,並可啟用由隔離代理組成的六階段流程,在沙箱中重現發現。它是 Cloudflare 漏洞探索框架的單一儲存庫起點。作者建議在用完即棄的容器或虛擬機中執行。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "應該在哪裡啟動代理?", "acceptedAnswer": {"@type": "Answer", "text": "請在目標儲存庫之外啟動,避免載入該儲存庫自帶的代理指示與設定。"}}, {"@type": "Question", "name": "如何使用?", "acceptedAnswer": {"@type": "Answer", "text": "以自然語言告訴程式代理,例如「security audit this codebase」,並提供儲存庫路徑。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/security-audit-skill/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/security-ops/index.html">資安稽核與運維</a>
+  <span>/</span>
+  <span>security-audit-skill</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/security-ops/index.html">資安稽核與運維</a>
+      <span class="velocity-pill">+487.8 stars/day</span>
+    </div>
+    <h1>security-audit-skill</h1>
+    <p class="detail-tagline">讓程式代理執行多階段資安稽核,並產出經獨立驗證的結構化發現。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">90.5k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+487.8</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">JavaScript</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">MIT</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">進階</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">這項 Cloudflare 技能可讓程式代理擔任資安稽核員:稽核整個程式庫、在 CI 中依稽核結果審查每次變更,並可啟用由隔離代理組成的六階段流程,在沙箱中重現發現。它是 Cloudflare 漏洞探索框架的單一儲存庫起點。作者建議在用完即棄的容器或虛擬機中執行。</p>
+    <div class="tag-row">
+      <span class="tag">#security-audit</span>
+      <span class="tag">#agent-skill</span>
+      <span class="tag">#code-review</span>
+      <span class="tag">#threat-model</span>
+      <span class="tag">#ci</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>稽核整個儲存庫並撰寫威脅模型</li>
+      <li>在 CI 中依主稽核結果審查分支或 PR</li>
+      <li>在沙箱中重現疑似漏洞</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>發現經獨立驗證且為結構化格式</li>
+        <li>有 Cloudflare 公開文章作為背景</li>
+        <li>MIT 授權</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>代理會讀取不可信程式碼並可執行指令,必須做好隔離</li>
+        <li>六階段深度流程會耗費大量代理時間與 token</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>應該在哪裡啟動代理?</summary>
+        <p>請在目標儲存庫之外啟動,避免載入該儲存庫自帶的代理指示與設定。</p>
+      </details>
+      <details class="faq-item">
+        <summary>如何使用?</summary>
+        <p>以自然語言告訴程式代理,例如「security audit this codebase」,並提供儲存庫路徑。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 54.5k</span>
+          <span class="velocity-pill">+602.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/artex/index.html">ARTEX</a></h3>
+        <p class="card-tagline">自架多代理滲透測試系統,每項發現皆附上實際流量證據。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「資安稽核與運維」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bob — 無相依套件的 3D 建模與路徑追蹤引擎，由 AI 代理以腳本驅動。 | AI 工具拾荒誌</title>
+  <meta name="description" content="Bob 是專為 AI 代理打造的 3D 建模、打光與渲染引擎，以單一小型靜態執行檔發佈，無相依套件。代理撰寫簡短的 Bob 腳本，讀取回饋檢查並修正錯誤，最後產出模型、圖片或影片。內含 CPU 路徑追蹤器與快速草稿模式。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/bob/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/bob/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/bob/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/bob/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Bob — 無相依套件的 3D 建模與路徑追蹤引擎，由 AI 代理以腳本驅動。 | AI 工具拾荒誌">
+  <meta property="og:description" content="Bob 是專為 AI 代理打造的 3D 建模、打光與渲染引擎，以單一小型靜態執行檔發佈，無相依套件。代理撰寫簡短的 Bob 腳本，讀取回饋檢查並修正錯誤，最後產出模型、圖片或影片。內含 CPU 路徑追蹤器與快速草稿模式。">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/bob/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Bob — 無相依套件的 3D 建模與路徑追蹤引擎，由 AI 代理以腳本驅動。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="Bob 是專為 AI 代理打造的 3D 建模、打光與渲染引擎，以單一小型靜態執行檔發佈，無相依套件。代理撰寫簡短的 Bob 腳本，讀取回饋檢查並修正錯誤，最後產出模型、圖片或影片。內含 CPU 路徑追蹤器與快速草稿模式。">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Bob", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/bob/", "codeRepository": "https://github.com/Bndrwe/bob", "description": "Bob 是專為 AI 代理打造的 3D 建模、打光與渲染引擎，以單一小型靜態執行檔發佈，無相依套件。代理撰寫簡短的 Bob 腳本，讀取回饋檢查並修正錯誤，最後產出模型、圖片或影片。內含 CPU 路徑追蹤器與快速草稿模式。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "腳本要自己寫嗎？", "acceptedAnswer": {"@type": "Answer", "text": "主要由代理撰寫；你也可在 Blender 或其他 3D 工具開啟 Bob 檔案手動編輯。"}}, {"@type": "Question", "name": "需要安裝相依套件嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不需要，README 說明為單一無相依的靜態執行檔。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/bob/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/voice-media/index.html">語音、3D 與多媒體</a>
+  <span>/</span>
+  <span>Bob</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/voice-media/index.html">語音、3D 與多媒體</a>
+      <span class="velocity-pill">+885.5 stars/day</span>
+    </div>
+    <h1>Bob</h1>
+    <p class="detail-tagline">無相依套件的 3D 建模與路徑追蹤引擎，由 AI 代理以腳本驅動。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://github.com/bndrwe/bob/releases/latest" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">4.3k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+885.5</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">Python</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">MIT</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">進階</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">Bob 是專為 AI 代理打造的 3D 建模、打光與渲染引擎，以單一小型靜態執行檔發佈，無相依套件。代理撰寫簡短的 Bob 腳本，讀取回饋檢查並修正錯誤，最後產出模型、圖片或影片。內含 CPU 路徑追蹤器與快速草稿模式。</p>
+    <div class="tag-row">
+      <span class="tag">#3d</span>
+      <span class="tag">#path-tracing</span>
+      <span class="tag">#cad</span>
+      <span class="tag">#mcp</span>
+      <span class="tag">#agents</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>讓代理產生類 CAD 零件與渲染圖</li>
+      <li>以 HDRI 光照製作擬真產品圖</li>
+      <li>用快速模式輸出草稿影片</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>單一小型執行檔，無相依</li>
+        <li>回饋檢查讓代理能自我修正</li>
+        <li>路徑追蹤之外提供快速草稿模式</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>與 Blender 的速度比較來自作者自訂的 31 件基準測試，未必通用</li>
+        <li>採 CPU 渲染；手動編輯需依賴其他 3D 工具</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>腳本要自己寫嗎？</summary>
+        <p>主要由代理撰寫；你也可在 Blender 或其他 3D 工具開啟 Bob 檔案手動編輯。</p>
+      </details>
+      <details class="faq-item">
+        <summary>需要安裝相依套件嗎？</summary>
+        <p>不需要，README 說明為單一無相依的靜態執行檔。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 40.4k</span>
+          <span class="velocity-pill">+1597.0/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/sculta/index.html">Sculta</a></h3>
+        <p class="card-tagline">為 AI 代理打造的精巧純 Rust 無頭 3D 建模引擎，含 CLI 與 MCP 伺服器。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 4.1k</span>
+          <span class="velocity-pill">+680.1/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/langcore-live2d-studio/index.html">LangCore Live2D Studio</a></h3>
+        <p class="card-tagline">以瀏覽器 WebGL2 運行、具本機鏡頭臉部追蹤的 Live2D 工作室。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 136k</span>
+          <span class="velocity-pill">+520.0/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/voicestudio/index.html">VoiceStudio</a></h3>
+        <p class="card-tagline">開源、完全本地執行的語音工作室,支援複製、配音、聽寫與有聲書。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「語音、3D 與多媒體」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

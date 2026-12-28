@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic Agent Skills — Anthropic&#39;s public examples of Agent Skills: folders of instructions, scripts and resources. | AI Tool Scavenger</title>
+  <meta name="description" content="This repository holds Anthropic&#39;s implementation of skills for Claude. Skills are self-contained folders of instructions, scripts and resources that Claude load">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/anthropics-skills/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Anthropic Agent Skills — Anthropic&#39;s public examples of Agent Skills: folders of instructions, scripts and resources. | AI Tool Scavenger">
+  <meta property="og:description" content="This repository holds Anthropic&#39;s implementation of skills for Claude. Skills are self-contained folders of instructions, scripts and resources that Claude load">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/">
+  <meta property="og:site_name" content="AI Tool Scavenger">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Anthropic Agent Skills — Anthropic&#39;s public examples of Agent Skills: folders of instructions, scripts and resources. | AI Tool Scavenger">
+  <meta name="twitter:description" content="This repository holds Anthropic&#39;s implementation of skills for Claude. Skills are self-contained folders of instructions, scripts and resources that Claude load">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Anthropic Agent Skills", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/", "codeRepository": "https://github.com/anthropics/skills", "description": "This repository holds Anthropic's implementation of skills for Claude. Skills are self-contained folders of instructions, scripts and resources that Claude loads dynamically to do specialized tasks repeatably. Examples range from creative work and web app testing to MCP server generation and enterprise workflows.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a skill?", "acceptedAnswer": {"@type": "Answer", "text": "A folder of instructions, scripts and resources that Claude loads on demand for a specialized task."}}, {"@type": "Question", "name": "Can I write my own?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The README links to guides on creating custom skills."}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../en/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI Tool Scavenger</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../en/index.html" class="active">Directory</a>
+        <a href="../../../en/newsletter/index.html">Newsletter</a>
+        <a href="../../../en/sponsor/index.html">Sponsor</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../zh/tools/anthropics-skills/index.html" hreflang="zh-Hant">繁中</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../en/index.html">Directory</a>
+  <span>/</span>
+  <a href="../../../en/category/coding-skills/index.html">Coding Agents &amp; Skills</a>
+  <span>/</span>
+  <span>Anthropic Agent Skills</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../en/category/coding-skills/index.html">Coding Agents &amp; Skills</a>
+      <span class="velocity-pill">+462.3 stars/day</span>
+    </div>
+    <h1>Anthropic Agent Skills</h1>
+    <p class="detail-tagline">Anthropic&#39;s public examples of Agent Skills: folders of instructions, scripts and resources.</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">213k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+462.3</span><span class="stat-label">Stars / Day</span></div>
+    <div class="stat-box"><span class="stat-value">Python</span><span class="stat-label">Language</span></div>
+    <div class="stat-box"><span class="stat-value">See repo</span><span class="stat-label">License</span></div>
+    <div class="stat-box"><span class="stat-value">Beginner</span><span class="stat-label">Difficulty</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>Overview</h2>
+    <p class="prose">This repository holds Anthropic&#39;s implementation of skills for Claude. Skills are self-contained folders of instructions, scripts and resources that Claude loads dynamically to do specialized tasks repeatably. Examples range from creative work and web app testing to MCP server generation and enterprise workflows.</p>
+    <div class="tag-row">
+      <span class="tag">#agent-skills</span>
+      <span class="tag">#claude</span>
+      <span class="tag">#mcp</span>
+      <span class="tag">#workflows</span>
+      <span class="tag">#examples</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>Practical Use Cases</h2>
+    <ul class="bullet-list">
+      <li>Learning how to structure a custom skill</li>
+      <li>Teaching an agent your company&#39;s brand or document workflows</li>
+      <li>Reusing example skills for testing web apps or generating MCP servers</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>Strengths</h2>
+      <ul class="bullet-list good">
+        <li>Official reference from the Claude team</li>
+        <li>Self-contained, easy-to-read skill folders</li>
+        <li>Follows the open Agent Skills standard</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>Limitations &amp; Caveats</h2>
+      <ul class="bullet-list warn">
+        <li>Examples are demonstrations and may need adaptation for production</li>
+        <li>License is not stated in the repo metadata; check individual skill folders</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>What is a skill?</summary>
+        <p>A folder of instructions, scripts and resources that Claude loads on demand for a specialized task.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I write my own?</summary>
+        <p>Yes. The README links to guides on creating custom skills.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>Related Tools in Coding Agents &amp; Skills</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 220k</span>
+          <span class="velocity-pill">+1145.9/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../en/tools/ponytail/index.html">Ponytail</a></h3>
+        <p class="card-tagline">An agent skill that nudges your AI to write only the code the task needs.</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 358k</span>
+          <span class="velocity-pill">+1104.8/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../en/tools/skills/index.html">Matt Pocock Skills</a></h3>
+        <p class="card-tagline">Small, composable agent skills for everyday engineering, usable with any model.</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 330k</span>
+          <span class="velocity-pill">+965.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../en/tools/ecc/index.html">ECC (Everything Claude Code)</a></h3>
+        <p class="card-tagline">Skills, memory and security tooling to optimize coding-agent harnesses across editors.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>Building an AI tool? Feature it at the top of Coding Agents &amp; Skills and in our weekly digest.</p>
+    <a class="btn secondary" href="../../../en/sponsor/index.html">Sponsor a Listing →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI Tool Scavenger</strong>
+        <p class="muted">Daily-curated open-source AI agents, workflows, and developer tools.</p>
+        <p class="muted small">Auto-updated daily · Last build: 2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../en/index.html">Home</a>
+        <a href="../../../en/newsletter/index.html">Newsletter</a>
+        <a href="../../../en/sponsor/index.html">Sponsor</a>
+        <a href="../../../rss-en.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

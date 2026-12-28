@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeskDive — 精巧的 Rust 單一執行檔，透過 stdio MCP 讓任何 AI 模型操控桌面。 | AI 工具拾荒誌</title>
+  <meta name="description" content="DeskDive 是以 Rust 撰寫的開源桌面控制工具，支援 Linux、macOS 與 Windows，並以小於 25 MiB 的單一執行檔發行。它透過 stdio MCP 連接程式開發代理，可搭配 DeepSeek、Gemini Live 或本地 Ollama 等模型。使用者移動滑鼠或按鍵即會暫停自動化，高風險操">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/deskdive/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/deskdive/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/deskdive/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/deskdive/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="DeskDive — 精巧的 Rust 單一執行檔，透過 stdio MCP 讓任何 AI 模型操控桌面。 | AI 工具拾荒誌">
+  <meta property="og:description" content="DeskDive 是以 Rust 撰寫的開源桌面控制工具，支援 Linux、macOS 與 Windows，並以小於 25 MiB 的單一執行檔發行。它透過 stdio MCP 連接程式開發代理，可搭配 DeepSeek、Gemini Live 或本地 Ollama 等模型。使用者移動滑鼠或按鍵即會暫停自動化，高風險操">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/deskdive/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="DeskDive — 精巧的 Rust 單一執行檔，透過 stdio MCP 讓任何 AI 模型操控桌面。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="DeskDive 是以 Rust 撰寫的開源桌面控制工具，支援 Linux、macOS 與 Windows，並以小於 25 MiB 的單一執行檔發行。它透過 stdio MCP 連接程式開發代理，可搭配 DeepSeek、Gemini Live 或本地 Ollama 等模型。使用者移動滑鼠或按鍵即會暫停自動化，高風險操">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "DeskDive", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/deskdive/", "codeRepository": "https://github.com/lymvista/DeskDive", "description": "DeskDive 是以 Rust 撰寫的開源桌面控制工具，支援 Linux、macOS 與 Windows，並以小於 25 MiB 的單一執行檔發行。它透過 stdio MCP 連接程式開發代理，可搭配 DeepSeek、Gemini Live 或本地 Ollama 等模型。使用者移動滑鼠或按鍵即會暫停自動化，高風險操作則需在本機確認對話框中核准，MCP 工具無法繞過。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "可以完全離線使用嗎？", "acceptedAnswer": {"@type": "Answer", "text": "README 指出可搭配本地 Ollama 模型離線運作。"}}, {"@type": "Question", "name": "支援哪些代理？", "acceptedAnswer": {"@type": "Answer", "text": "可透過 stdio MCP 連接 Claude Code、Codex、OpenCode 與 Cursor 等程式開發代理。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/deskdive/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/browser-automation/index.html">瀏覽器與桌面控制</a>
+  <span>/</span>
+  <span>DeskDive</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/browser-automation/index.html">瀏覽器與桌面控制</a>
+      <span class="velocity-pill">+864.5 stars/day</span>
+    </div>
+    <h1>DeskDive</h1>
+    <p class="detail-tagline">精巧的 Rust 單一執行檔，透過 stdio MCP 讓任何 AI 模型操控桌面。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://deskdive.dev/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">6.6k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+864.5</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">Rust</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">Apache-2.0</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">進階</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">DeskDive 是以 Rust 撰寫的開源桌面控制工具，支援 Linux、macOS 與 Windows，並以小於 25 MiB 的單一執行檔發行。它透過 stdio MCP 連接程式開發代理，可搭配 DeepSeek、Gemini Live 或本地 Ollama 等模型。使用者移動滑鼠或按鍵即會暫停自動化，高風險操作則需在本機確認對話框中核准，MCP 工具無法繞過。</p>
+    <div class="tag-row">
+      <span class="tag">#desktop-agent</span>
+      <span class="tag">#computer-use</span>
+      <span class="tag">#mcp</span>
+      <span class="tag">#rust</span>
+      <span class="tag">#ollama</span>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>快速開始</h2>
+    <div class="code-box">
+      <code id="quickStartCmd">npx skills add lymvista/DeskDive</code>
+      <button class="copy-btn" type="button" data-copy-target="quickStartCmd">複製</button>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>讓 Claude Code 或 Codex 操作沒有 API 的桌面應用程式</li>
+      <li>搭配本地 Ollama 模型進行離線桌面自動化</li>
+      <li>為電腦操控代理加上人工確認的安全層</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>單一小型原生執行檔，無需 Electron</li>
+        <li>實體輸入暫停與本機確認機制，讓使用者保有控制權</li>
+        <li>可透過 stdio MCP 連接多款程式開發代理與多種模型</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>專案很新且成長快速，穩定性尚待驗證</li>
+        <li>擷取延遲等效能數據為專案自述，此處未經獨立驗證</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>可以完全離線使用嗎？</summary>
+        <p>README 指出可搭配本地 Ollama 模型離線運作。</p>
+      </details>
+      <details class="faq-item">
+        <summary>支援哪些代理？</summary>
+        <p>可透過 stdio MCP 連接 Claude Code、Codex、OpenCode 與 Cursor 等程式開發代理。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 45.4k</span>
+          <span class="velocity-pill">+3479.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/freefall/index.html">Freefall</a></h3>
+        <p class="card-tagline">能聽、能看螢幕、能代為操作的語音桌面代理，支援任意模型。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 3.3k</span>
+          <span class="velocity-pill">+1567.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/blood-browser/index.html">blood-browser</a></h3>
+        <p class="card-tagline">從零打造、單一 26 MB 檔案的無頭瀏覽器，專為爬取與自動化設計。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 9.1k</span>
+          <span class="velocity-pill">+861.1/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/opensky/index.html">Opensky</a></h3>
+        <p class="card-tagline">以語音或文字操控桌面的免費 AI 代理，並可使用本地模型。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「瀏覽器與桌面控制」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

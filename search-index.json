@@ -1,0 +1,425 @@
+[
+  {
+    "slug": "freefall",
+    "name": "Freefall",
+    "category": "browser-automation",
+    "tagline_en": "Voice and screen agent that listens, watches your display, and clicks, with any model.",
+    "tagline_zh": "能聽、能看螢幕、能代為操作的語音桌面代理，支援任意模型。",
+    "stars": 45445,
+    "stars_per_day": 3479.5,
+    "language": "Python",
+    "tags": [
+      "computer-use",
+      "voice-agent",
+      "desktop-agent",
+      "multi-model",
+      "macos"
+    ]
+  },
+  {
+    "slug": "sculta",
+    "name": "Sculta",
+    "category": "voice-media",
+    "tagline_en": "A compact pure-Rust headless 3D modeling engine for AI agents, with CLI and MCP server.",
+    "tagline_zh": "為 AI 代理打造的精巧純 Rust 無頭 3D 建模引擎，含 CLI 與 MCP 伺服器。",
+    "stars": 40416,
+    "stars_per_day": 1597.0,
+    "language": "Rust",
+    "tags": [
+      "3d-modeling",
+      "mcp",
+      "rust",
+      "cad",
+      "ai-agents"
+    ]
+  },
+  {
+    "slug": "blood-browser",
+    "name": "blood-browser",
+    "category": "browser-automation",
+    "tagline_en": "A from-scratch headless browser in one 26 MB file, built for scraping and automation.",
+    "tagline_zh": "從零打造、單一 26 MB 檔案的無頭瀏覽器，專為爬取與自動化設計。",
+    "stars": 3325,
+    "stars_per_day": 1567.4,
+    "language": "JavaScript",
+    "tags": [
+      "headless-browser",
+      "scraping",
+      "mcp",
+      "playwright",
+      "automation"
+    ]
+  },
+  {
+    "slug": "dsh-go",
+    "name": "dsh-Go",
+    "category": "ai-agents",
+    "tagline_en": "A cross-platform client that runs coding agents on your phone and controls your computer remotely.",
+    "tagline_zh": "跨平台客戶端，在手機上執行編碼代理，並可遠端遙控你的電腦。",
+    "stars": 81213,
+    "stars_per_day": 1258.9,
+    "language": "Dart",
+    "tags": [
+      "coding-agent",
+      "mobile",
+      "remote-control",
+      "acp",
+      "multi-agent"
+    ]
+  },
+  {
+    "slug": "ponytail",
+    "name": "Ponytail",
+    "category": "coding-skills",
+    "tagline_en": "An agent skill that nudges your AI to write only the code the task needs.",
+    "tagline_zh": "讓 AI 代理只寫任務所需程式碼的技能套件。",
+    "stars": 220356,
+    "stars_per_day": 1145.9,
+    "language": "JavaScript",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "cursor-rules",
+      "developer-tools",
+      "token-saving"
+    ]
+  },
+  {
+    "slug": "skills",
+    "name": "Matt Pocock Skills",
+    "category": "coding-skills",
+    "tagline_en": "Small, composable agent skills for everyday engineering, usable with any model.",
+    "tagline_zh": "小巧可組合的代理技能集，專為日常工程開發設計，適用任何模型。",
+    "stars": 358363,
+    "stars_per_day": 1104.8,
+    "language": "Shell",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "engineering",
+      "composable"
+    ]
+  },
+  {
+    "slug": "ecc",
+    "name": "ECC (Everything Claude Code)",
+    "category": "coding-skills",
+    "tagline_en": "Skills, memory and security tooling to optimize coding-agent harnesses across editors.",
+    "tagline_zh": "為各類程式代理提供技能、記憶與安全機制的效能優化系統。",
+    "stars": 330131,
+    "stars_per_day": 965.4,
+    "language": "JavaScript",
+    "tags": [
+      "claude-code",
+      "agent-harness",
+      "skills",
+      "memory",
+      "security"
+    ]
+  },
+  {
+    "slug": "game-anything",
+    "name": "Game-Anything (AGX)",
+    "category": "ai-agents",
+    "tagline_en": "Agent-native platform that turns topics you want to learn into interactive games.",
+    "tagline_zh": "以代理驅動的平台，將想學的主題轉成互動遊戲。",
+    "stars": 9646,
+    "stars_per_day": 898.5,
+    "language": "JavaScript",
+    "tags": [
+      "game-generation",
+      "edtech",
+      "agentic-ai",
+      "browser-games"
+    ]
+  },
+  {
+    "slug": "bob",
+    "name": "Bob",
+    "category": "voice-media",
+    "tagline_en": "A dependency-free 3D modeling and path-tracing engine that AI agents drive via scripts.",
+    "tagline_zh": "無相依套件的 3D 建模與路徑追蹤引擎，由 AI 代理以腳本驅動。",
+    "stars": 4337,
+    "stars_per_day": 885.5,
+    "language": "Python",
+    "tags": [
+      "3d",
+      "path-tracing",
+      "cad",
+      "mcp",
+      "agents"
+    ]
+  },
+  {
+    "slug": "all-uncensored-ai",
+    "name": "uai (all-uncensored-ai)",
+    "category": "local-models",
+    "tagline_en": "One command that picks, installs and tunes a local uncensored model in Ollama for your hardware.",
+    "tagline_zh": "一行指令依硬體挑選、安裝並調校 Ollama 本地無審查模型。",
+    "stars": 8838,
+    "stars_per_day": 868.6,
+    "language": "Python",
+    "tags": [
+      "ollama",
+      "local-llm",
+      "gguf",
+      "offline-ai",
+      "cli"
+    ]
+  },
+  {
+    "slug": "deskdive",
+    "name": "DeskDive",
+    "category": "browser-automation",
+    "tagline_en": "Compact Rust binary giving any AI model or coding agent desktop control via stdio MCP.",
+    "tagline_zh": "精巧的 Rust 單一執行檔，透過 stdio MCP 讓任何 AI 模型操控桌面。",
+    "stars": 6623,
+    "stars_per_day": 864.5,
+    "language": "Rust",
+    "tags": [
+      "desktop-agent",
+      "computer-use",
+      "mcp",
+      "rust",
+      "ollama"
+    ]
+  },
+  {
+    "slug": "opensky",
+    "name": "Opensky",
+    "category": "browser-automation",
+    "tagline_en": "Free desktop AI agent you control by voice or text, with local-model option.",
+    "tagline_zh": "以語音或文字操控桌面的免費 AI 代理，並可使用本地模型。",
+    "stars": 9059,
+    "stars_per_day": 861.1,
+    "language": "JavaScript",
+    "tags": [
+      "desktop-agent",
+      "voice-control",
+      "computer-use",
+      "electron",
+      "ollama"
+    ]
+  },
+  {
+    "slug": "superpowers",
+    "name": "Superpowers",
+    "category": "coding-skills",
+    "tagline_en": "Composable skills and a development methodology for coding agents.",
+    "tagline_zh": "為程式開發代理打造的可組合技能與開發方法論。",
+    "stars": 344366,
+    "stars_per_day": 782.2,
+    "language": "Shell",
+    "tags": [
+      "agent-skills",
+      "sdlc",
+      "coding-agents",
+      "subagents",
+      "methodology"
+    ]
+  },
+  {
+    "slug": "orca",
+    "name": "Orca",
+    "category": "ai-agents",
+    "tagline_en": "Run a fleet of coding bots on your own Claude Code or Codex subscription.",
+    "tagline_zh": "以自己的 Claude Code 或 Codex 訂閱運行一群程式開發機器人。",
+    "stars": 216389,
+    "stars_per_day": 745.4,
+    "language": "TypeScript",
+    "tags": [
+      "agent-ide",
+      "claude-code",
+      "codex",
+      "orchestration",
+      "multi-agent"
+    ]
+  },
+  {
+    "slug": "langcore-live2d-studio",
+    "name": "LangCore Live2D Studio",
+    "category": "voice-media",
+    "tagline_en": "Browser-based WebGL2 Live2D studio with local webcam face tracking.",
+    "tagline_zh": "以瀏覽器 WebGL2 運行、具本機鏡頭臉部追蹤的 Live2D 工作室。",
+    "stars": 4142,
+    "stars_per_day": 680.1,
+    "language": "TypeScript",
+    "tags": [
+      "live2d",
+      "webgl2",
+      "face-tracking",
+      "avatar",
+      "agent-skills"
+    ]
+  },
+  {
+    "slug": "artex",
+    "name": "ARTEX",
+    "category": "security-ops",
+    "tagline_en": "Self-hosted multi-agent pentesting that ties every finding to captured evidence.",
+    "tagline_zh": "自架多代理滲透測試系統,每項發現皆附上實際流量證據。",
+    "stars": 54522,
+    "stars_per_day": 602.4,
+    "language": "Go",
+    "tags": [
+      "pentesting",
+      "autonomous-agents",
+      "bug-bounty",
+      "self-hosted",
+      "golang"
+    ]
+  },
+  {
+    "slug": "hermes-agent",
+    "name": "Hermes Agent",
+    "category": "ai-agents",
+    "tagline_en": "Self-improving agent with persistent memory, skills and multi-platform messaging.",
+    "tagline_zh": "具備長期記憶與技能學習、可在多平台對話的自我進化代理。",
+    "stars": 276584,
+    "stars_per_day": 534.2,
+    "language": "Python",
+    "tags": [
+      "ai-agent",
+      "memory",
+      "skills",
+      "cron",
+      "multi-platform"
+    ]
+  },
+  {
+    "slug": "voicestudio",
+    "name": "VoiceStudio",
+    "category": "voice-media",
+    "tagline_en": "Open-source, fully local voice studio for cloning, dubbing, dictation and audiobooks.",
+    "tagline_zh": "開源、完全本地執行的語音工作室,支援複製、配音、聽寫與有聲書。",
+    "stars": 136380,
+    "stars_per_day": 520.0,
+    "language": "Python",
+    "tags": [
+      "voice-cloning",
+      "dubbing",
+      "local-first",
+      "transcription",
+      "audiobook"
+    ]
+  },
+  {
+    "slug": "security-audit-skill",
+    "name": "security-audit-skill",
+    "category": "security-ops",
+    "tagline_en": "Coding-agent skill for multi-phase security audits with verified, machine-readable findings.",
+    "tagline_zh": "讓程式代理執行多階段資安稽核,並產出經獨立驗證的結構化發現。",
+    "stars": 90494,
+    "stars_per_day": 487.8,
+    "language": "JavaScript",
+    "tags": [
+      "security-audit",
+      "agent-skill",
+      "code-review",
+      "threat-model",
+      "ci"
+    ]
+  },
+  {
+    "slug": "anthropics-skills",
+    "name": "Anthropic Agent Skills",
+    "category": "coding-skills",
+    "tagline_en": "Anthropic's public examples of Agent Skills: folders of instructions, scripts and resources.",
+    "tagline_zh": "Anthropic 公開的 Agent Skills 範例:由指示、腳本與資源組成的資料夾。",
+    "stars": 212709,
+    "stars_per_day": 462.3,
+    "language": "Python",
+    "tags": [
+      "agent-skills",
+      "claude",
+      "mcp",
+      "workflows",
+      "examples"
+    ]
+  },
+  {
+    "slug": "ui-ux-pro-max-skill",
+    "name": "UI UX Pro Max",
+    "category": "coding-skills",
+    "tagline_en": "An AI skill that adds design intelligence to coding agents for building polished UI/UX.",
+    "tagline_zh": "為程式開發代理加入設計智慧的 AI 技能，協助打造專業 UI/UX。",
+    "stars": 173887,
+    "stars_per_day": 441.9,
+    "language": "Python",
+    "tags": [
+      "ai-skills",
+      "ui-design",
+      "claude-code",
+      "design-system",
+      "cursor"
+    ]
+  },
+  {
+    "slug": "harness2",
+    "name": "Harness²",
+    "category": "ai-agents",
+    "tagline_en": "A framework that recursively refines an agent's harness while keeping model weights fixed.",
+    "tagline_zh": "在不更動模型權重下，遞迴優化代理執行框架（harness）的研究框架。",
+    "stars": 33771,
+    "stars_per_day": 420.9,
+    "language": "Python",
+    "tags": [
+      "agent-harness",
+      "recursive-agents",
+      "research",
+      "codex",
+      "opencode"
+    ]
+  },
+  {
+    "slug": "agent-reach",
+    "name": "Agent Reach",
+    "category": "ai-agents",
+    "tagline_en": "One CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu.",
+    "tagline_zh": "一個 CLI 讓 AI 代理讀取並搜尋 Twitter、Reddit、YouTube、B站與小紅書。",
+    "stars": 126840,
+    "stars_per_day": 413.1,
+    "language": "Python",
+    "tags": [
+      "agent-tools",
+      "cli",
+      "web-search",
+      "claude-code",
+      "scraping"
+    ]
+  },
+  {
+    "slug": "hyperframes",
+    "name": "HyperFrames",
+    "category": "voice-media",
+    "tagline_en": "Open-source framework that turns HTML, CSS and JS into deterministic MP4 video, built for agents.",
+    "tagline_zh": "將 HTML、CSS 與 JS 轉為可重現 MP4 影片的開源框架，專為代理設計。",
+    "stars": 115053,
+    "stars_per_day": 385.2,
+    "language": "TypeScript",
+    "tags": [
+      "ai-video",
+      "html-to-video",
+      "claude-code",
+      "ffmpeg",
+      "agent-skills"
+    ]
+  },
+  {
+    "slug": "t3code",
+    "name": "T3 Code",
+    "category": "coding-skills",
+    "tagline_en": "Open-source control plane for running Claude Code, Codex and other coding agents from desktop, web or phone.",
+    "tagline_zh": "開源控制中樞，可從桌面、網頁或手機操控 Claude Code、Codex 等程式代理。",
+    "stars": 114360,
+    "stars_per_day": 350.8,
+    "language": "TypeScript",
+    "tags": [
+      "coding-agents",
+      "agent-orchestration",
+      "claude-code",
+      "codex",
+      "remote-control"
+    ]
+  }
+]

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HyperFrames — 將 HTML、CSS 與 JS 轉為可重現 MP4 影片的開源框架，專為代理設計。 | AI 工具拾荒誌</title>
+  <meta name="description" content="HyperFrames 是 HeyGen 推出、採 Apache-2.0 授權的框架，可將 HTML、CSS、JavaScript、媒體與可定位動畫渲染為可重現的 MP4 影片。可透過 CLI、搭配 Claude Code、Codex、Cursor 等代理的技能，或瀏覽器版 Studio 使用。使用者可編輯自己的素材，">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hyperframes/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/hyperframes/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hyperframes/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/hyperframes/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="HyperFrames — 將 HTML、CSS 與 JS 轉為可重現 MP4 影片的開源框架，專為代理設計。 | AI 工具拾荒誌">
+  <meta property="og:description" content="HyperFrames 是 HeyGen 推出、採 Apache-2.0 授權的框架，可將 HTML、CSS、JavaScript、媒體與可定位動畫渲染為可重現的 MP4 影片。可透過 CLI、搭配 Claude Code、Codex、Cursor 等代理的技能，或瀏覽器版 Studio 使用。使用者可編輯自己的素材，">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hyperframes/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="HyperFrames — 將 HTML、CSS 與 JS 轉為可重現 MP4 影片的開源框架，專為代理設計。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="HyperFrames 是 HeyGen 推出、採 Apache-2.0 授權的框架，可將 HTML、CSS、JavaScript、媒體與可定位動畫渲染為可重現的 MP4 影片。可透過 CLI、搭配 Claude Code、Codex、Cursor 等代理的技能，或瀏覽器版 Studio 使用。使用者可編輯自己的素材，">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "HyperFrames", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hyperframes/", "codeRepository": "https://github.com/heygen-com/hyperframes", "description": "HyperFrames 是 HeyGen 推出、採 Apache-2.0 授權的框架，可將 HTML、CSS、JavaScript、媒體與可定位動畫渲染為可重現的 MP4 影片。可透過 CLI、搭配 Claude Code、Codex、Cursor 等代理的技能，或瀏覽器版 Studio 使用。使用者可編輯自己的素材，或建立與重製影片，並保有可逐幀修改的專案。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "需要 React 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。README 指出只要撰寫 HTML、CSS 與 JavaScript。"}}, {"@type": "Question", "name": "可以不安裝直接使用嗎？", "acceptedAnswer": {"@type": "Answer", "text": "README 提到可使用瀏覽器版 HyperFrames Studio，不需寫程式或安裝。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/hyperframes/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/voice-media/index.html">語音、3D 與多媒體</a>
+  <span>/</span>
+  <span>HyperFrames</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/voice-media/index.html">語音、3D 與多媒體</a>
+      <span class="velocity-pill">+385.2 stars/day</span>
+    </div>
+    <h1>HyperFrames</h1>
+    <p class="detail-tagline">將 HTML、CSS 與 JS 轉為可重現 MP4 影片的開源框架，專為代理設計。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://hyperframes.studio" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">115k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+385.2</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">TypeScript</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">Apache-2.0</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">進階</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">HyperFrames 是 HeyGen 推出、採 Apache-2.0 授權的框架，可將 HTML、CSS、JavaScript、媒體與可定位動畫渲染為可重現的 MP4 影片。可透過 CLI、搭配 Claude Code、Codex、Cursor 等代理的技能，或瀏覽器版 Studio 使用。使用者可編輯自己的素材，或建立與重製影片，並保有可逐幀修改的專案。</p>
+    <div class="tag-row">
+      <span class="tag">#ai-video</span>
+      <span class="tag">#html-to-video</span>
+      <span class="tag">#claude-code</span>
+      <span class="tag">#ffmpeg</span>
+      <span class="tag">#agent-skills</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>讓程式代理依提示產生含標題與字幕的影片</li>
+      <li>對自己的素材做局部修改，例如新增字幕或加快剪輯</li>
+      <li>用 HTML 範本在流程中重複渲染影片</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>以網頁技術進行可重現渲染，不需 React</li>
+        <li>多種入口：CLI、代理技能與瀏覽器 Studio</li>
+        <li>Apache 2.0 授權</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>深入客製化需熟悉 HTML/CSS/JS</li>
+        <li>託管版 Studio 功能可能依賴 HeyGen 服務</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>需要 React 嗎？</summary>
+        <p>不需要。README 指出只要撰寫 HTML、CSS 與 JavaScript。</p>
+      </details>
+      <details class="faq-item">
+        <summary>可以不安裝直接使用嗎？</summary>
+        <p>README 提到可使用瀏覽器版 HyperFrames Studio，不需寫程式或安裝。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 40.4k</span>
+          <span class="velocity-pill">+1597.0/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/sculta/index.html">Sculta</a></h3>
+        <p class="card-tagline">為 AI 代理打造的精巧純 Rust 無頭 3D 建模引擎，含 CLI 與 MCP 伺服器。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 4.3k</span>
+          <span class="velocity-pill">+885.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/bob/index.html">Bob</a></h3>
+        <p class="card-tagline">無相依套件的 3D 建模與路徑追蹤引擎，由 AI 代理以腳本驅動。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 4.1k</span>
+          <span class="velocity-pill">+680.1/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/langcore-live2d-studio/index.html">LangCore Live2D Studio</a></h3>
+        <p class="card-tagline">以瀏覽器 WebGL2 運行、具本機鏡頭臉部追蹤的 Live2D 工作室。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「語音、3D 與多媒體」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

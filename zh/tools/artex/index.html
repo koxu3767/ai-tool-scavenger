@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARTEX — 自架多代理滲透測試系統,每項發現皆附上實際流量證據。 | AI 工具拾荒誌</title>
+  <meta name="description" content="ARTEX 是以 Go 撰寫、可自行架設的 LLM 驅動滲透測試平台。規劃器將目標拆解為多個意圖,由工作代理使用實際工具執行,並把結果寫入兩張相連的圖:目標資訊與測試進度。發現可附上擷取的 HTTP 請求與回應,所有自主動作皆受範圍規則、核准關卡與預算限制。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/artex/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/artex/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/artex/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/artex/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ARTEX — 自架多代理滲透測試系統,每項發現皆附上實際流量證據。 | AI 工具拾荒誌">
+  <meta property="og:description" content="ARTEX 是以 Go 撰寫、可自行架設的 LLM 驅動滲透測試平台。規劃器將目標拆解為多個意圖,由工作代理使用實際工具執行,並把結果寫入兩張相連的圖:目標資訊與測試進度。發現可附上擷取的 HTTP 請求與回應,所有自主動作皆受範圍規則、核准關卡與預算限制。">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/artex/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ARTEX — 自架多代理滲透測試系統,每項發現皆附上實際流量證據。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="ARTEX 是以 Go 撰寫、可自行架設的 LLM 驅動滲透測試平台。規劃器將目標拆解為多個意圖,由工作代理使用實際工具執行,並把結果寫入兩張相連的圖:目標資訊與測試進度。發現可附上擷取的 HTTP 請求與回應,所有自主動作皆受範圍規則、核准關卡與預算限制。">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "ARTEX", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/artex/", "codeRepository": "https://github.com/BaaRai/ARTEX", "description": "ARTEX 是以 Go 撰寫、可自行架設的 LLM 驅動滲透測試平台。規劃器將目標拆解為多個意圖,由工作代理使用實際工具執行,並把結果寫入兩張相連的圖:目標資訊與測試進度。發現可附上擷取的 HTTP 請求與回應,所有自主動作皆受範圍規則、核准關卡與預算限制。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "可以對任意目標使用嗎?", "acceptedAnswer": {"@type": "Answer", "text": "不可以。它會執行實際的攻擊性工具,務必只用於已明確授權的資產,並先設定好範圍規則。"}}, {"@type": "Question", "name": "支援哪些 LLM?", "acceptedAnswer": {"@type": "Answer", "text": "專案說明為不綁定特定模型,支援的供應商請參考安裝與設定文件。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/artex/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/security-ops/index.html">資安稽核與運維</a>
+  <span>/</span>
+  <span>ARTEX</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/security-ops/index.html">資安稽核與運維</a>
+      <span class="velocity-pill">+602.4 stars/day</span>
+    </div>
+    <h1>ARTEX</h1>
+    <p class="detail-tagline">自架多代理滲透測試系統,每項發現皆附上實際流量證據。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">54.5k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+602.4</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">Go</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">AGPL-3.0</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">專業</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">ARTEX 是以 Go 撰寫、可自行架設的 LLM 驅動滲透測試平台。規劃器將目標拆解為多個意圖,由工作代理使用實際工具執行,並把結果寫入兩張相連的圖:目標資訊與測試進度。發現可附上擷取的 HTTP 請求與回應,所有自主動作皆受範圍規則、核准關卡與預算限制。</p>
+    <div class="tag-row">
+      <span class="tag">#pentesting</span>
+      <span class="tag">#autonomous-agents</span>
+      <span class="tag">#bug-bounty</span>
+      <span class="tag">#self-hosted</span>
+      <span class="tag">#golang</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>需要可重現證據的授權滲透測試</li>
+      <li>在明確範圍內進行的漏洞賞金作業</li>
+      <li>對高風險動作設有人工核准的內部資安評估</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>發現與擷取的流量及資產綁定,便於驗證</li>
+        <li>範圍規則、核准關卡與預算限制自主行為</li>
+        <li>可自行架設且不綁定特定模型</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>屬攻擊性工具,僅可用於已取得授權的系統</li>
+        <li>AGPL-3.0 授權對網路服務有開源義務</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>可以對任意目標使用嗎?</summary>
+        <p>不可以。它會執行實際的攻擊性工具,務必只用於已明確授權的資產,並先設定好範圍規則。</p>
+      </details>
+      <details class="faq-item">
+        <summary>支援哪些 LLM?</summary>
+        <p>專案說明為不綁定特定模型,支援的供應商請參考安裝與設定文件。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 90.5k</span>
+          <span class="velocity-pill">+487.8/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/security-audit-skill/index.html">security-audit-skill</a></h3>
+        <p class="card-tagline">讓程式代理執行多階段資安稽核,並產出經獨立驗證的結構化發現。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「資安稽核與運維」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

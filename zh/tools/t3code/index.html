@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T3 Code — 開源控制中樞，可從桌面、網頁或手機操控 Claude Code、Codex 等程式代理。 | AI 工具拾荒誌</title>
+  <meta name="description" content="T3 Code 在你的電腦上執行程式代理，並提供涵蓋桌面、網頁、iOS 與 Android 的統一介面。它操控你已登入的代理，包括 Claude Code、Codex、OpenCode、GitHub Copilot 與任何 ACP 代理，且不轉售 token。每個對話串可使用獨立的 git worktree，並內建 d">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/t3code/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/t3code/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/t3code/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/t3code/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="T3 Code — 開源控制中樞，可從桌面、網頁或手機操控 Claude Code、Codex 等程式代理。 | AI 工具拾荒誌">
+  <meta property="og:description" content="T3 Code 在你的電腦上執行程式代理，並提供涵蓋桌面、網頁、iOS 與 Android 的統一介面。它操控你已登入的代理，包括 Claude Code、Codex、OpenCode、GitHub Copilot 與任何 ACP 代理，且不轉售 token。每個對話串可使用獨立的 git worktree，並內建 d">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/t3code/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="T3 Code — 開源控制中樞，可從桌面、網頁或手機操控 Claude Code、Codex 等程式代理。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="T3 Code 在你的電腦上執行程式代理，並提供涵蓋桌面、網頁、iOS 與 Android 的統一介面。它操控你已登入的代理，包括 Claude Code、Codex、OpenCode、GitHub Copilot 與任何 ACP 代理，且不轉售 token。每個對話串可使用獨立的 git worktree，並內建 d">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "T3 Code", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/t3code/", "codeRepository": "https://github.com/pingdotgg/t3code", "description": "T3 Code 在你的電腦上執行程式代理，並提供涵蓋桌面、網頁、iOS 與 Android 的統一介面。它操控你已登入的代理，包括 Claude Code、Codex、OpenCode、GitHub Copilot 與任何 ACP 代理，且不轉售 token。每個對話串可使用獨立的 git worktree，並內建 diff 檢視、commit、push 與開 PR。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "它有自己的模型嗎？", "acceptedAnswer": {"@type": "Answer", "text": "沒有。它操控你電腦上已設定好的代理，不轉售 token。"}}, {"@type": "Question", "name": "支援哪些代理？", "acceptedAnswer": {"@type": "Answer", "text": "包含 Claude Code、Codex、OpenCode、GitHub Copilot 與任何相容 ACP 的代理，其餘請見 README。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/t3code/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/coding-skills/index.html">程式開發與技能框架</a>
+  <span>/</span>
+  <span>T3 Code</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/coding-skills/index.html">程式開發與技能框架</a>
+      <span class="velocity-pill">+350.8 stars/day</span>
+    </div>
+    <h1>T3 Code</h1>
+    <p class="detail-tagline">開源控制中樞，可從桌面、網頁或手機操控 Claude Code、Codex 等程式代理。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://t3.codes" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">114k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+350.8</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">TypeScript</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">MIT</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">入門</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">T3 Code 在你的電腦上執行程式代理，並提供涵蓋桌面、網頁、iOS 與 Android 的統一介面。它操控你已登入的代理，包括 Claude Code、Codex、OpenCode、GitHub Copilot 與任何 ACP 代理，且不轉售 token。每個對話串可使用獨立的 git worktree，並內建 diff 檢視、commit、push 與開 PR。</p>
+    <div class="tag-row">
+      <span class="tag">#coding-agents</span>
+      <span class="tag">#agent-orchestration</span>
+      <span class="tag">#claude-code</span>
+      <span class="tag">#codex</span>
+      <span class="tag">#remote-control</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>在桌前啟動代理任務，用手機核准下一步</li>
+      <li>在對話中切換模型，或將任務從 Claude 交給 Codex</li>
+      <li>在獨立 worktree 中檢視 diff 並開啟 PR</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>使用你現有的代理訂閱，不轉售 token</li>
+        <li>單一伺服器，各端對話串同步</li>
+        <li>MIT 授權，支援透過 Tailscale 或 T3 Connect 遠端存取</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>需先在本機安裝並登入底層代理</li>
+        <li>遠端存取設定會帶來網路與安全層面的考量</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>它有自己的模型嗎？</summary>
+        <p>沒有。它操控你電腦上已設定好的代理，不轉售 token。</p>
+      </details>
+      <details class="faq-item">
+        <summary>支援哪些代理？</summary>
+        <p>包含 Claude Code、Codex、OpenCode、GitHub Copilot 與任何相容 ACP 的代理，其餘請見 README。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 220k</span>
+          <span class="velocity-pill">+1145.9/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/ponytail/index.html">Ponytail</a></h3>
+        <p class="card-tagline">讓 AI 代理只寫任務所需程式碼的技能套件。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 358k</span>
+          <span class="velocity-pill">+1104.8/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/skills/index.html">Matt Pocock Skills</a></h3>
+        <p class="card-tagline">小巧可組合的代理技能集，專為日常工程開發設計，適用任何模型。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 330k</span>
+          <span class="velocity-pill">+965.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/ecc/index.html">ECC (Everything Claude Code)</a></h3>
+        <p class="card-tagline">為各類程式代理提供技能、記憶與安全機制的效能優化系統。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「程式開發與技能框架」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

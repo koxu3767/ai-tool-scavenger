@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI 工具拾荒誌</title>
+    <link>https://koxu3767.github.io/ai-tool-scavenger/zh/</link>
+    <description>每日自動追蹤 GitHub、Hacker News 與 Reddit 上成長最快的開源 AI Agent、開發者技能框架、本地部署模型與自動化工具。</description>
+    <language>zh-Hant</language>
+    <lastBuildDate>Mon, 28 Dec 2026 10:55:42 +0800</lastBuildDate>
+    <item>
+      <title>Freefall (+3479.5/d · 45.4k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/freefall/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/freefall/</guid>
+      <description>Freefall 是支援 Mac、Windows 與 Linux 的語音加螢幕代理（Windows 與 Linux 為預覽版）。它會串流你的螢幕與語音，在你說話的同時就開始動作，並把快速判斷交給輕量決策模型，大模型只負責規劃。可搭配 OpenAI、Anthropic、Google Gemini、OpenRouter 或本機模型。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Sculta (+1597.0/d · 40.4k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/sculta/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/sculta/</guid>
+      <description>Sculta 是以純 Rust 撰寫、面向 AI 代理的無頭 3D 多面體建模引擎，定位為無頭 Blender 的替代方案。它提供宣告式管線語言、語意選取器、流形布林運算與免 GPU 預覽渲染，並提供 4 個工具的 MCP 伺服器。README 中的效能數據為專案自行宣稱。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>blood-browser (+1567.4/d · 3.3k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/blood-browser/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/blood-browser/</guid>
+      <description>blood-browser 是以 Blood 語言從零撰寫的無頭瀏覽器，內部不含 Chromium。可輸出執行 JavaScript 後的 HTML、Markdown 與截圖，並支援 Playwright、Puppeteer、Selenium 與 MCP。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>dsh-Go (+1258.9/d · 81.2k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/dsh-go/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/dsh-go/</guid>
+      <description>dsh-Go 是 DeepSeek Harness 與其他編碼代理的社群客戶端，支援 Android、iOS、HarmonyOS、Windows、macOS 與 Linux。可在同一介面切換 Claude Code、Codex、Gemini CLI、OpenCode、Qwen Code、Goose 等代理，共用 API 金鑰，並透過 SSH 連線。另有多代理協作的 Agent Hive 與 Live2D 陪伴功能。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Ponytail (+1145.9/d · 220k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/ponytail/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/ponytail/</guid>
+      <description>Ponytail 是適用於 Claude Code、Cursor 等編碼代理的技能與外掛。它引導代理只寫任務所需的程式碼，同時保留驗證、錯誤處理、安全性與無障礙。README 提到在其自行設計的 39 項任務基準中減少程式碼、時間、成本與 token，但我未驗證這些數據。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Matt Pocock Skills (+1104.8/d · 358k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/skills/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/skills/</guid>
+      <description>作者日常工程工作中使用的代理技能合集，設計上強調小巧、易於調整且可組合，作為 GSD、BMAD、Spec-Kit 這類主導流程的框架之替代方案。可作為多種代理的外掛安裝，或透過 skills.sh 複製到專案中。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>ECC (Everything Claude Code) (+965.4/d · 330k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/ecc/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/ecc/</guid>
+      <description>ECC 是代理運行框架的優化系統，為 Claude Code、Codex、Opencode、Cursor 等提供技能、直覺、記憶、安全與研究優先的開發流程。採 MIT 授權，另有付費的 GitHub App 供私有儲存庫使用。README 強調僅應從官方管道安裝。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Game-Anything (AGX) (+898.5/d · 9.6k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/game-anything/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/game-anything/</guid>
+      <description>Game-Anything（AGX）是以代理為核心的學習遊戲平台，把知識融入遊戲規則而非被動測驗。支援自行生成遊戲，並有 GameHub 讓社群透過 PR 分享。透過 npm 發佈，需要 Node 與 Python。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Bob (+885.5/d · 4.3k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/bob/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/bob/</guid>
+      <description>Bob 是專為 AI 代理打造的 3D 建模、打光與渲染引擎，以單一小型靜態執行檔發佈，無相依套件。代理撰寫簡短的 Bob 腳本，讀取回饋檢查並修正錯誤，最後產出模型、圖片或影片。內含 CPU 路徑追蹤器與快速草稿模式。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>uai (all-uncensored-ai) (+868.6/d · 8.8k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/all-uncensored-ai/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/all-uncensored-ai/</guid>
+      <description>uai 會檢查 GPU、記憶體與剩餘磁碟空間，挑選適合的排名最高無審查模型，並安裝 Ollama 與模型。它會建立依可用記憶體調整上下文長度（8K 至 64K）的 `my-ai`，並提供含 20 題的 `uai test`。作者實測僅在單一 RTX 3060 環境，Mac、Linux 與手機尚未實測。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>DeskDive (+864.5/d · 6.6k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/deskdive/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/deskdive/</guid>
+      <description>DeskDive 是以 Rust 撰寫的開源桌面控制工具，支援 Linux、macOS 與 Windows，並以小於 25 MiB 的單一執行檔發行。它透過 stdio MCP 連接程式開發代理，可搭配 DeepSeek、Gemini Live 或本地 Ollama 等模型。使用者移動滑鼠或按鍵即會暫停自動化，高風險操作則需在本機確認對話框中核准，MCP 工具無法繞過。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Opensky (+861.1/d · 9.1k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/opensky/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/opensky/</guid>
+      <description>Opensky 是以 Electron 打造的 AI 桌面代理，支援 macOS、Windows 與 Linux。你可用語音或文字下達指令，它能開啟應用程式、指出按鈕、點擊、捲動與輸入。可用 ChatGPT 登入、自備 API 金鑰，或搭配 Ollama 與 Whisper 在本機執行。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Superpowers (+782.2/d · 344k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/superpowers/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/superpowers/</guid>
+      <description>Superpowers 是為程式開發代理設計的軟體開發方法論，由可組合的技能與引導代理使用這些技能的初始指示組成。代理不會直接開始寫程式，而是先詢問你的真正目標並共同釐清規格。專案列出多種代理的安裝方式，包括 Claude Code、Codex、Cursor、Gemini CLI、GitHub Copilot CLI 與 OpenCode。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Orca (+745.4/d · 216k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/orca/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/orca/</guid>
+      <description>Orca 是開源的代理開發環境，可用你自己的 Claude Code、Codex 等訂閱同時運行多個程式開發代理。你能從 Slack、Linear 或 GitHub 請機器人修正錯誤，再審查產出的 pull request。它支援協調多個工作代理、透過 SSH 的遠端伺服器，以及用於通知的行動應用程式。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>LangCore Live2D Studio (+680.1/d · 4.1k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/langcore-live2d-studio/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/langcore-live2d-studio/</guid>
+      <description>LangCore Live2D Studio 是 WebGL2 的 Live2D 工具，可將一張角色設定圖轉成 47 個部件的骨架並支援 Physics3。它透過 MediaPipe 的 ARKit 52 臉部追蹤，讓你用鏡頭驅動角色。README 表示追蹤在本機進行以保護隱私，並提供桌面與行動介面及 Agent Skill。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>ARTEX (+602.4/d · 54.5k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/artex/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/artex/</guid>
+      <description>ARTEX 是以 Go 撰寫、可自行架設的 LLM 驅動滲透測試平台。規劃器將目標拆解為多個意圖,由工作代理使用實際工具執行,並把結果寫入兩張相連的圖:目標資訊與測試進度。發現可附上擷取的 HTTP 請求與回應,所有自主動作皆受範圍規則、核准關卡與預算限制。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Hermes Agent (+534.2/d · 277k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hermes-agent/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hermes-agent/</guid>
+      <description>Nous Research 推出的 Hermes Agent 會記住使用者偏好、搜尋過往對話,並把複雜任務轉為可重複使用的技能。提供完整終端介面、可同時串接 Telegram、Discord、Slack、WhatsApp 與 Signal 的單一閘道,以及內建排程。支援多種模型供應商,並相容 agentskills.io 標準。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>VoiceStudio (+520.0/d · 136k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/voicestudio/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/voicestudio/</guid>
+      <description>VoiceStudio 是主打本地優先的 ElevenLabs 替代方案,涵蓋聲音複製、聲音設計、影片配音、聽寫、轉錄與有聲書製作,宣稱支援 646 種語言。可自選引擎並只下載需要的模型,另提供本地 API、MCP、可重用流程與監看資料夾以便自動化。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>security-audit-skill (+487.8/d · 90.5k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/security-audit-skill/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/security-audit-skill/</guid>
+      <description>這項 Cloudflare 技能可讓程式代理擔任資安稽核員:稽核整個程式庫、在 CI 中依稽核結果審查每次變更,並可啟用由隔離代理組成的六階段流程,在沙箱中重現發現。它是 Cloudflare 漏洞探索框架的單一儲存庫起點。作者建議在用完即棄的容器或虛擬機中執行。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Agent Skills (+462.3/d · 213k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/anthropics-skills/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/anthropics-skills/</guid>
+      <description>此儲存庫收錄 Anthropic 為 Claude 實作的技能。技能是獨立的資料夾,包含指示、腳本與資源,Claude 會動態載入以穩定完成特定任務。範例涵蓋創意應用、網頁應用測試、MCP 伺服器產生與企業工作流程。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>UI UX Pro Max (+441.9/d · 174k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/ui-ux-pro-max-skill/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/ui-ux-pro-max-skill/</guid>
+      <description>UI UX Pro Max 是一套 AI 技能，讓程式開發助理具備設計知識，可跨平台與框架打造專業的 UI/UX。v2.0 的核心是設計系統產生器，會分析專案需求並產出量身打造的設計系統建議，包含頁面模式與 CTA 配置。專案標註支援 Claude Code、Codex、Cursor、Copilot 等工具。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Harness² (+420.9/d · 33.8k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/harness2/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/harness2/</guid>
+      <description>Harness² 是 Google Research 推出的即插即用框架，用於遞迴式代理 harness 優化，也就是調整模型周邊的提示詞、工具、記憶、技能與編排。它結合任務層級的 Propose–Probe–Compose 精進流程，以及跨任務累積經驗的持久改進 harness。此版本支援平行與循序遞迴，並可使用 OpenCode 與 Codex 執行器。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Agent Reach (+413.1/d · 127k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/agent-reach/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/agent-reach/</guid>
+      <description>Agent Reach 是免費開源的 CLI，讓 AI 代理能讀取小紅書、B站、YouTube、Reddit、V2EX、雪球與 GitHub 等平台內容。可在本地安裝到 Claude Code、Codex、Cursor、OpenClaw 等代理，也提供雲端版本。主要針對一般網路搜尋不易處理的內容，例如影片字幕與需登入才能看的貼文。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>HyperFrames (+385.2/d · 115k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hyperframes/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hyperframes/</guid>
+      <description>HyperFrames 是 HeyGen 推出、採 Apache-2.0 授權的框架，可將 HTML、CSS、JavaScript、媒體與可定位動畫渲染為可重現的 MP4 影片。可透過 CLI、搭配 Claude Code、Codex、Cursor 等代理的技能，或瀏覽器版 Studio 使用。使用者可編輯自己的素材，或建立與重製影片，並保有可逐幀修改的專案。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>T3 Code (+350.8/d · 114k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/zh/tools/t3code/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/zh/tools/t3code/</guid>
+      <description>T3 Code 在你的電腦上執行程式代理，並提供涵蓋桌面、網頁、iOS 與 Android 的統一介面。它操控你已登入的代理，包括 Claude Code、Codex、OpenCode、GitHub Copilot 與任何 ACP 代理，且不轉售 token。每個對話串可使用獨立的 git worktree，並內建 diff 檢視、commit、push 與開 PR。</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hermes Agent — 具備長期記憶與技能學習、可在多平台對話的自我進化代理。 | AI 工具拾荒誌</title>
+  <meta name="description" content="Nous Research 推出的 Hermes Agent 會記住使用者偏好、搜尋過往對話,並把複雜任務轉為可重複使用的技能。提供完整終端介面、可同時串接 Telegram、Discord、Slack、WhatsApp 與 Signal 的單一閘道,以及內建排程。支援多種模型供應商,並相容 agentskills.i">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hermes-agent/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/hermes-agent/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hermes-agent/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/hermes-agent/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Hermes Agent — 具備長期記憶與技能學習、可在多平台對話的自我進化代理。 | AI 工具拾荒誌">
+  <meta property="og:description" content="Nous Research 推出的 Hermes Agent 會記住使用者偏好、搜尋過往對話,並把複雜任務轉為可重複使用的技能。提供完整終端介面、可同時串接 Telegram、Discord、Slack、WhatsApp 與 Signal 的單一閘道,以及內建排程。支援多種模型供應商,並相容 agentskills.i">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hermes-agent/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Hermes Agent — 具備長期記憶與技能學習、可在多平台對話的自我進化代理。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="Nous Research 推出的 Hermes Agent 會記住使用者偏好、搜尋過往對話,並把複雜任務轉為可重複使用的技能。提供完整終端介面、可同時串接 Telegram、Discord、Slack、WhatsApp 與 Signal 的單一閘道,以及內建排程。支援多種模型供應商,並相容 agentskills.i">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Hermes Agent", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/hermes-agent/", "codeRepository": "https://github.com/NousResearch/hermes-agent", "description": "Nous Research 推出的 Hermes Agent 會記住使用者偏好、搜尋過往對話,並把複雜任務轉為可重複使用的技能。提供完整終端介面、可同時串接 Telegram、Discord、Slack、WhatsApp 與 Signal 的單一閘道,以及內建排程。支援多種模型供應商,並相容 agentskills.io 標準。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "可以使用自己的模型端點嗎?", "acceptedAnswer": {"@type": "Answer", "text": "可以。README 列出 Nous Portal、OpenRouter、OpenAI 與自訂端點,並可用 `hermes model` 切換。"}}, {"@type": "Question", "name": "支援哪些聊天平台?", "acceptedAnswer": {"@type": "Answer", "text": "透過單一閘道支援 Telegram、Discord、Slack、WhatsApp、Signal 與命令列。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/hermes-agent/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/ai-agents/index.html">AI 代理與自動化</a>
+  <span>/</span>
+  <span>Hermes Agent</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/ai-agents/index.html">AI 代理與自動化</a>
+      <span class="velocity-pill">+534.2 stars/day</span>
+    </div>
+    <h1>Hermes Agent</h1>
+    <p class="detail-tagline">具備長期記憶與技能學習、可在多平台對話的自我進化代理。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+      <a class="btn secondary" href="https://hermesagent.com" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">277k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+534.2</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">Python</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">NOASSERTION</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">進階</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">Nous Research 推出的 Hermes Agent 會記住使用者偏好、搜尋過往對話,並把複雜任務轉為可重複使用的技能。提供完整終端介面、可同時串接 Telegram、Discord、Slack、WhatsApp 與 Signal 的單一閘道,以及內建排程。支援多種模型供應商,並相容 agentskills.io 標準。</p>
+    <div class="tag-row">
+      <span class="tag">#ai-agent</span>
+      <span class="tag">#memory</span>
+      <span class="tag">#skills</span>
+      <span class="tag">#cron</span>
+      <span class="tag">#multi-platform</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>可從聊天軟體與終端機使用的個人助理</li>
+      <li>以自然語言設定的定期報告、備份與稽核</li>
+      <li>從重複的複雜任務累積可重用技能</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>一個指令即可切換模型,避免綁定</li>
+        <li>以全文檢索與記憶支援跨對話回想</li>
+        <li>筆電或伺服器皆可執行</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>GitHub 顯示授權為 NOASSERTION,README 標示 MIT,商用前請自行確認</li>
+        <li>常駐的訊息與排程權限需謹慎管理憑證</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>可以使用自己的模型端點嗎?</summary>
+        <p>可以。README 列出 Nous Portal、OpenRouter、OpenAI 與自訂端點,並可用 `hermes model` 切換。</p>
+      </details>
+      <details class="faq-item">
+        <summary>支援哪些聊天平台?</summary>
+        <p>透過單一閘道支援 Telegram、Discord、Slack、WhatsApp、Signal 與命令列。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 81.2k</span>
+          <span class="velocity-pill">+1258.9/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/dsh-go/index.html">dsh-Go</a></h3>
+        <p class="card-tagline">跨平台客戶端，在手機上執行編碼代理，並可遠端遙控你的電腦。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 9.6k</span>
+          <span class="velocity-pill">+898.5/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/game-anything/index.html">Game-Anything (AGX)</a></h3>
+        <p class="card-tagline">以代理驅動的平台，將想學的主題轉成互動遊戲。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 216k</span>
+          <span class="velocity-pill">+745.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/orca/index.html">Orca</a></h3>
+        <p class="card-tagline">以自己的 Claude Code 或 Codex 訂閱運行一群程式開發機器人。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「AI 代理與自動化」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

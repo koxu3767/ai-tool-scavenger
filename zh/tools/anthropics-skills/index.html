@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic Agent Skills — Anthropic 公開的 Agent Skills 範例:由指示、腳本與資源組成的資料夾。 | AI 工具拾荒誌</title>
+  <meta name="description" content="此儲存庫收錄 Anthropic 為 Claude 實作的技能。技能是獨立的資料夾,包含指示、腳本與資源,Claude 會動態載入以穩定完成特定任務。範例涵蓋創意應用、網頁應用測試、MCP 伺服器產生與企業工作流程。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/anthropics-skills/">
+  <link rel="alternate" hreflang="en" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/anthropics-skills/">
+  <link rel="alternate" hreflang="x-default" href="https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/">
+  <link rel="alternate" type="application/rss+xml" title="AI Tool Scavenger RSS" href="../../../rss-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 工具拾荒誌 RSS" href="../../../rss-zh.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Anthropic Agent Skills — Anthropic 公開的 Agent Skills 範例:由指示、腳本與資源組成的資料夾。 | AI 工具拾荒誌">
+  <meta property="og:description" content="此儲存庫收錄 Anthropic 為 Claude 實作的技能。技能是獨立的資料夾,包含指示、腳本與資源,Claude 會動態載入以穩定完成特定任務。範例涵蓋創意應用、網頁應用測試、MCP 伺服器產生與企業工作流程。">
+  <meta property="og:url" content="https://koxu3767.github.io/ai-tool-scavenger/zh/tools/anthropics-skills/">
+  <meta property="og:site_name" content="AI 工具拾荒誌">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Anthropic Agent Skills — Anthropic 公開的 Agent Skills 範例:由指示、腳本與資源組成的資料夾。 | AI 工具拾荒誌">
+  <meta name="twitter:description" content="此儲存庫收錄 Anthropic 為 Claude 實作的技能。技能是獨立的資料夾,包含指示、腳本與資源,Claude 會動態載入以穩定完成特定任務。範例涵蓋創意應用、網頁應用測試、MCP 伺服器產生與企業工作流程。">
+  <link rel="stylesheet" href="../../../static/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Anthropic Agent Skills", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://koxu3767.github.io/ai-tool-scavenger/zh/tools/anthropics-skills/", "codeRepository": "https://github.com/anthropics/skills", "description": "此儲存庫收錄 Anthropic 為 Claude 實作的技能。技能是獨立的資料夾,包含指示、腳本與資源,Claude 會動態載入以穩定完成特定任務。範例涵蓋創意應用、網頁應用測試、MCP 伺服器產生與企業工作流程。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "什麼是技能?", "acceptedAnswer": {"@type": "Answer", "text": "一個包含指示、腳本與資源的資料夾,Claude 會在需要時載入以完成特定任務。"}}, {"@type": "Question", "name": "可以自己撰寫嗎?", "acceptedAnswer": {"@type": "Answer", "text": "可以。README 附有建立自訂技能的說明連結。"}}]}]}</script>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('ats_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh/index.html">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-text">AI 工具拾荒誌</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../../../zh/index.html" class="active">精選目錄</a>
+        <a href="../../../zh/newsletter/index.html">每週電子報</a>
+        <a href="../../../zh/sponsor/index.html">贊助合作</a>
+        <a class="ext-link" href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill-btn lang-switch" href="../../../en/tools/anthropics-skills/index.html" hreflang="en">EN</a>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../../../zh/index.html">首頁</a>
+  <span>/</span>
+  <a href="../../../zh/category/coding-skills/index.html">程式開發與技能框架</a>
+  <span>/</span>
+  <span>Anthropic Agent Skills</span>
+</nav>
+
+<article class="detail-article">
+  <header class="detail-header">
+    <div class="card-top">
+      <a class="cat-pill" href="../../../zh/category/coding-skills/index.html">程式開發與技能框架</a>
+      <span class="velocity-pill">+462.3 stars/day</span>
+    </div>
+    <h1>Anthropic Agent Skills</h1>
+    <p class="detail-tagline">Anthropic 公開的 Agent Skills 範例:由指示、腳本與資源組成的資料夾。</p>
+    <div class="detail-cta-row">
+      <a class="btn primary" href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫 ↗</a>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="stat-box"><span class="stat-value">213k</span><span class="stat-label">GitHub Stars</span></div>
+    <div class="stat-box"><span class="stat-value">+462.3</span><span class="stat-label">每日新增 Stars</span></div>
+    <div class="stat-box"><span class="stat-value">Python</span><span class="stat-label">主要語言</span></div>
+    <div class="stat-box"><span class="stat-value">見倉庫</span><span class="stat-label">授權條款</span></div>
+    <div class="stat-box"><span class="stat-value">入門</span><span class="stat-label">上手難度</span></div>
+  </section>
+
+  <section class="detail-section">
+    <h2>工具簡介</h2>
+    <p class="prose">此儲存庫收錄 Anthropic 為 Claude 實作的技能。技能是獨立的資料夾,包含指示、腳本與資源,Claude 會動態載入以穩定完成特定任務。範例涵蓋創意應用、網頁應用測試、MCP 伺服器產生與企業工作流程。</p>
+    <div class="tag-row">
+      <span class="tag">#agent-skills</span>
+      <span class="tag">#claude</span>
+      <span class="tag">#mcp</span>
+      <span class="tag">#workflows</span>
+      <span class="tag">#examples</span>
+    </div>
+  </section>
+
+
+  <section class="detail-section">
+    <h2>實戰應用場景</h2>
+    <ul class="bullet-list">
+      <li>學習如何組織自訂技能</li>
+      <li>讓代理學會公司品牌或文件流程</li>
+      <li>重用範例技能來測試網頁應用或產生 MCP 伺服器</li>
+    </ul>
+  </section>
+
+  <div class="pros-cons-grid">
+    <section class="detail-section card-panel">
+      <h2>優勢亮點</h2>
+      <ul class="bullet-list good">
+        <li>來自 Claude 團隊的官方參考</li>
+        <li>結構獨立、易於閱讀</li>
+        <li>遵循開放的 Agent Skills 標準</li>
+      </ul>
+    </section>
+    <section class="detail-section card-panel">
+      <h2>限制與注意事項</h2>
+      <ul class="bullet-list warn">
+        <li>範例以示範為主,用於正式環境前可能需調整</li>
+        <li>儲存庫中繼資料未標示授權,請查看各技能資料夾</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <section class="detail-section">
+    <h2>常見問題 (FAQ)</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>什麼是技能?</summary>
+        <p>一個包含指示、腳本與資源的資料夾,Claude 會在需要時載入以完成特定任務。</p>
+      </details>
+      <details class="faq-item">
+        <summary>可以自己撰寫嗎?</summary>
+        <p>可以。README 附有建立自訂技能的說明連結。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <h2>同分類推薦工具</h2>
+    <div class="tools-grid compact">
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 220k</span>
+          <span class="velocity-pill">+1145.9/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/ponytail/index.html">Ponytail</a></h3>
+        <p class="card-tagline">讓 AI 代理只寫任務所需程式碼的技能套件。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 358k</span>
+          <span class="velocity-pill">+1104.8/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/skills/index.html">Matt Pocock Skills</a></h3>
+        <p class="card-tagline">小巧可組合的代理技能集，專為日常工程開發設計，適用任何模型。</p>
+      </article>
+      <article class="tool-card">
+        <div class="card-top">
+          <span class="meta-item">★ 330k</span>
+          <span class="velocity-pill">+965.4/d</span>
+        </div>
+        <h3 class="card-title"><a href="../../../zh/tools/ecc/index.html">ECC (Everything Claude Code)</a></h3>
+        <p class="card-tagline">為各類程式代理提供技能、記憶與安全機制的效能優化系統。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promo-box inline-promo">
+    <p>想讓自己的 AI 工具出現在「程式開發與技能框架」分類置頂與每週電子報？</p>
+    <a class="btn secondary" href="../../../zh/sponsor/index.html">查看贊助方案 →</a>
+  </section>
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI 工具拾荒誌</strong>
+        <p class="muted">每日自動精選高成長開源 AI Agent、實戰工作流與開發工具。</p>
+        <p class="muted small">每日自動更新・最後建置：2026-12-28</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../../zh/index.html">首頁</a>
+        <a href="../../../zh/newsletter/index.html">週報存檔</a>
+        <a href="../../../zh/sponsor/index.html">贊助方案</a>
+        <a href="../../../rss-zh.xml">RSS</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="../../../llms.txt">llms.txt</a>
+        <a href="https://www.youtube.com/channel/UCh3rXz7JavXzMzl_4zOZy2Q" target="_blank" rel="noopener noreferrer">科技拾荒者 YouTube ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

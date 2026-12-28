@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI Tool Scavenger</title>
+    <link>https://koxu3767.github.io/ai-tool-scavenger/en/</link>
+    <description>A daily-updated bilingual directory tracking the fastest-growing open-source AI agents, coding skills, local LLMs, voice/3D tools, and security automation.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 10:55:42 +0800</lastBuildDate>
+    <item>
+      <title>Freefall (+3479.5/d · 45.4k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/freefall/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/freefall/</guid>
+      <description>Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview). It streams your screen and voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the larger model only plans. It works with OpenAI, Anthropic, Google Gemini, OpenRouter or a local model.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Sculta (+1597.0/d · 40.4k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/sculta/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/sculta/</guid>
+      <description>Sculta is a pure-Rust headless 3D polyhedral modeling engine aimed at AI agents, positioned as an alternative to headless Blender. It uses a declarative pipe language, semantic selectors, manifold boolean operations, and a zero-GPU preview renderer, and exposes a 4-tool MCP server. The performance figures in the README are the project's own claims.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>blood-browser (+1567.4/d · 3.3k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/blood-browser/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/blood-browser/</guid>
+      <description>blood-browser is a headless browser written from scratch in the Blood language, with no Chromium inside. It can output rendered HTML, Markdown and screenshots, and works with Playwright, Puppeteer, Selenium and MCP.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>dsh-Go (+1258.9/d · 81.2k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/dsh-go/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/dsh-go/</guid>
+      <description>dsh-Go is a community client for DeepSeek Harness and other coding agents on Android, iOS, HarmonyOS, Windows, macOS and Linux. It lets you switch between agents such as Claude Code, Codex, Gemini CLI, OpenCode, Qwen Code and Goose in one UI, share API keys across them, and connect over SSH. It also has an Agent Hive for multi-agent rooms and a Live2D companion.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Ponytail (+1145.9/d · 220k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/ponytail/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/ponytail/</guid>
+      <description>Ponytail is a skill and plugin for coding agents such as Claude Code and Cursor. It steers the agent to write only what the task needs while keeping validation, error handling, security and accessibility. The README reports reductions in code, time, cost and tokens on its own benchmark of 39 tasks, which I have not verified.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Matt Pocock Skills (+1104.8/d · 358k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/skills/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/skills/</guid>
+      <description>A collection of agent skills the author uses daily for engineering work. They are designed to be small, easy to adapt and composable, as an alternative to process-owning frameworks like GSD, BMAD and Spec-Kit. They install as plugins for several agents or can be copied into a project via skills.sh.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>ECC (Everything Claude Code) (+965.4/d · 330k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/ecc/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/ecc/</guid>
+      <description>ECC is an agent harness optimization system offering skills, instincts, memory, security and research-first development for Claude Code, Codex, Opencode, Cursor and others. It is MIT-licensed, with an optional paid hosted GitHub App for private repos. The README stresses installing only from official channels.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Game-Anything (AGX) (+898.5/d · 9.6k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/game-anything/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/game-anything/</guid>
+      <description>Game-Anything (AGX) is an agent-native gaming platform for learning, where knowledge is embedded in game rules instead of passive quizzes. It supports generating your own games and a GameHub for sharing community-built games via PR. It is distributed through npm and requires Node and Python.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Bob (+885.5/d · 4.3k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/bob/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/bob/</guid>
+      <description>Bob is a 3D modeling, lighting and rendering engine built for AI agents, shipped as a single small static binary with no dependencies. The agent writes a short Bob script, reads Bob's feedback checks, fixes errors and returns a model, image or video. It includes a CPU path tracer and a fast draft mode.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>uai (all-uncensored-ai) (+868.6/d · 8.8k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/all-uncensored-ai/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/all-uncensored-ai/</guid>
+      <description>uai checks your GPU, RAM and free disk, picks the strongest ranked uncensored model that fits, then installs Ollama and the model. It builds a `my-ai` profile with context sized to free memory (8K to 64K) and includes a `uai test` command with 20 questions. The author's measurements are on a single RTX 3060 setup; Mac, Linux and phones are not yet measured.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>DeskDive (+864.5/d · 6.6k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/deskdive/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/deskdive/</guid>
+      <description>DeskDive is an open-source Rust desktop-control tool for Linux, macOS and Windows, shipped as a single stripped binary under 25 MiB. It connects coding agents over stdio MCP and can work with models such as DeepSeek, Gemini Live or local Ollama. Moving the mouse or pressing a key pauses automation, and high-risk actions require a local Confirm dialog that MCP tools cannot bypass.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Opensky (+861.1/d · 9.1k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/opensky/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/opensky/</guid>
+      <description>Opensky is an Electron-based AI desktop agent for macOS, Windows and Linux. You give it instructions by voice or text, and it can open apps, point to buttons, click, scroll and type across windows. It supports signing in with ChatGPT, using your own API key, or running locally with Ollama and Whisper.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Superpowers (+782.2/d · 344k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/superpowers/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/superpowers/</guid>
+      <description>Superpowers is a software development methodology for coding agents, built from composable skills plus initial instructions that make the agent use them. Instead of jumping straight into code, the agent first asks what you are trying to do and works out a spec with you. It lists install instructions for many agents, including Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI and OpenCode.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Orca (+745.4/d · 216k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/orca/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/orca/</guid>
+      <description>Orca is an open-source agent IDE for running many coding agents, using your own Claude Code, Codex or other subscriptions. You can ask a bot from Slack, Linear or GitHub to fix a bug and review the resulting pull request. It supports orchestrating worker agents, remote servers over SSH, and a mobile app for notifications.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>LangCore Live2D Studio (+680.1/d · 4.1k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/langcore-live2d-studio/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/langcore-live2d-studio/</guid>
+      <description>LangCore Live2D Studio is a WebGL2 Live2D tool that turns a single character sheet into a 47-part rig with Physics3. It uses ARKit 52 face tracking via MediaPipe so you can animate the character with your webcam. The README says tracking is local for privacy and provides desktop and mobile UI plus an Agent Skill.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>ARTEX (+602.4/d · 54.5k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/artex/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/artex/</guid>
+      <description>ARTEX is a self-hosted, LLM-driven penetration testing platform written in Go. A planner splits a goal into intents, workers run real tools, and results are written into two linked graphs: target knowledge and test progress. Findings can carry the captured HTTP request and response, and autonomous actions pass through scope rules, approval gates and budgets.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Hermes Agent (+534.2/d · 277k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/hermes-agent/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/hermes-agent/</guid>
+      <description>Hermes Agent from Nous Research remembers preferences, searches past conversations and turns complex tasks into reusable skills. It offers a terminal UI, a single gateway for Telegram, Discord, Slack, WhatsApp and Signal, and a built-in cron scheduler. It works with many model providers and is compatible with the agentskills.io standard.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>VoiceStudio (+520.0/d · 136k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/voicestudio/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/voicestudio/</guid>
+      <description>VoiceStudio is a local-first alternative to ElevenLabs covering voice cloning, voice design, video dubbing, dictation, transcription and audiobook creation, with a claimed 646-language reach. You choose engines and download only the models you need. It also exposes a local API, MCP, reusable recipes and watch folders for automation.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>security-audit-skill (+487.8/d · 90.5k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/security-audit-skill/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/security-audit-skill/</guid>
+      <description>This Cloudflare skill turns a coding agent into a security auditor that audits a whole codebase, reviews each change in CI against that audit, and can run a six-phase workflow of isolated agents that reproduce findings in a sandbox. It is the single-repo starting point that seeded Cloudflare's vulnerability discovery harness. The authors recommend running it in a disposable container or VM.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Agent Skills (+462.3/d · 213k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/anthropics-skills/</guid>
+      <description>This repository holds Anthropic's implementation of skills for Claude. Skills are self-contained folders of instructions, scripts and resources that Claude loads dynamically to do specialized tasks repeatably. Examples range from creative work and web app testing to MCP server generation and enterprise workflows.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>UI UX Pro Max (+441.9/d · 174k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/ui-ux-pro-max-skill/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/ui-ux-pro-max-skill/</guid>
+      <description>UI UX Pro Max is an AI skill that gives coding assistants design knowledge for building professional UI/UX across platforms and frameworks. Its v2.0 centerpiece is a Design System Generator that analyzes project requirements and outputs a tailored design system recommendation, including page pattern and CTA guidance. It is tagged for Claude Code, Codex, Cursor, Copilot and similar tools.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Harness² (+420.9/d · 33.8k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/harness2/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/harness2/</guid>
+      <description>Harness² is a plug-and-play framework from Google Research for recursive agent harnessing, i.e. optimizing the prompts, tools, memory, skills and orchestration around a model. It uses task-level Propose–Probe–Compose refinement plus a persistent improvement harness that accumulates lessons across tasks. The release supports parallel and sequential recursion and OpenCode and Codex executors.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Agent Reach (+413.1/d · 127k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/agent-reach/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/agent-reach/</guid>
+      <description>Agent Reach is a free, open-source CLI that gives AI agents access to content on platforms such as XiaoHongShu, Bilibili, YouTube, Reddit, V2EX, Xueqiu and GitHub. It installs locally into agents like Claude Code, Codex, Cursor and OpenClaw, and also offers a cloud version. It targets content that generic web search handles poorly, such as video subtitles and login-gated posts.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>HyperFrames (+385.2/d · 115k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/hyperframes/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/hyperframes/</guid>
+      <description>HyperFrames is HeyGen's Apache-2.0 framework for rendering HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. You can use it through the CLI, from coding agents like Claude Code, Codex and Cursor via skills, or through a browser-based Studio. It lets you edit your own footage or create and remake videos as editable projects.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>T3 Code (+350.8/d · 114k★)</title>
+      <link>https://koxu3767.github.io/ai-tool-scavenger/en/tools/t3code/</link>
+      <guid isPermaLink="true">https://koxu3767.github.io/ai-tool-scavenger/en/tools/t3code/</guid>
+      <description>T3 Code runs coding agents on your machine and gives them a single interface across desktop, web, iOS and Android. It drives agents you are already signed in to, including Claude Code, Codex, OpenCode, GitHub Copilot and any ACP agent, without reselling tokens. Each thread can use its own git worktree, with built-in diff review, commit, push and pull request.</description>
+      <pubDate>Mon, 28 Dec 2026 10:55:42 +0800</pubDate>
+    </item>
+  </channel>
+</rss>
